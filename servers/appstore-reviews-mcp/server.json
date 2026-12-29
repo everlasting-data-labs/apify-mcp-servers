@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.everlasting-data-labs/appstore-reviews-mcp",
+  "title": "iOS App Store Reviews & Pain-Point Analyzer MCP",
+  "description": "Multi-country iOS App Store reviews, 5-star histograms, bug clusters, and churn-risk signals.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/everlasting_card/appstore-reviews-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token sent as a Bearer token (console.apify.com > Settings > API & Integrations). Agents without an account can buy prepaid x402/MPP/Skyfire tokens at https://agi.apify.com.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {apify_token}",
+          "variables": {
+            "apify_token": {
+              "description": "Your Apify API token",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+    "source": "github"
+  }
+}

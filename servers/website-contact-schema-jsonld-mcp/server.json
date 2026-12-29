@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.everlasting-data-labs/website-contact-schema-jsonld-mcp",
+  "title": "Website Contact Info, Socials & Schema.org JSON-LD MCP",
+  "description": "Extract role-classified business emails, socials, Schema.org JSON-LD, OpenGraph & B2B CTAs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token sent as a Bearer token (console.apify.com > Settings > API & Integrations). Agents without an account can buy prepaid x402/MPP/Skyfire tokens at https://agi.apify.com.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {apify_token}",
+          "variables": {
+            "apify_token": {
+              "description": "Your Apify API token",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+    "source": "github"
+  }
+}

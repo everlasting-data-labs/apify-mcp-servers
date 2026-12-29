@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.everlasting-data-labs/domain-techstack-rdap-mcp",
+  "title": "Domain Tech-Stack, RDAP, DNS & SSL Intelligence MCP",
+  "description": "80+ web tech fingerprints, IANA RDAP registration/age, DNS SPF/DMARC/SaaS TXT, and TLS audits.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/everlasting_card/domain-techstack-rdap-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://everlasting-card--domain-techstack-rdap-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token sent as a Bearer token (console.apify.com > Settings > API & Integrations). Agents without an account can buy prepaid x402/MPP/Skyfire tokens at https://agi.apify.com.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {apify_token}",
+          "variables": {
+            "apify_token": {
+              "description": "Your Apify API token",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+    "source": "github"
+  }
+}
