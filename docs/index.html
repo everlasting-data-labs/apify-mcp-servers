@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everlasting Data Labs — Live Pure-HTTP MCP &amp; REST Intelligence Servers</title>
+  <meta name="description" content="Five zero-browser, pure-HTTP Streamable HTTP MCP servers hosted on Apify Standby: App Store &amp; Google Play reviews, Website Contacts &amp; JSON-LD, Domain Tech-Stack/RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.">
+  <style>
+    :root { --bg: #0b1120; --card: #111a2e; --border: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent2: #34d399; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 1020px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    header { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; }
+    header img.logo { width: 64px; height: 64px; border-radius: 14px; }
+    h1 { margin: 0; font-size: 1.75rem; }
+    h2 { margin-top: 2.25rem; font-size: 1.25rem; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: .4rem; }
+    p.lead { color: var(--muted); margin: .4rem 0 0; }
+    .badges { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; align-items: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.15rem; }
+    .card h3 { margin: 0 0 .45rem; font-size: 1.05rem; }
+    .card p { margin: 0 0 .65rem; font-size: .92rem; color: var(--muted); }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .84rem; }
+    code { background: #0f172a; padding: .15rem .35rem; border-radius: 5px; color: var(--accent2); word-break: break-all; }
+    pre { background: #0f172a; border: 1px solid var(--border); padding: 1rem; border-radius: 10px; overflow-x: auto; color: #e2e8f0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; flex-wrap: wrap; gap: .75rem; font-size: .86rem; margin-top: .6rem; align-items: center; }
+    footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .86rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="logo" src="https://raw.githubusercontent.com/everlasting-data-labs/apify-mcp-servers/main/assets/logo.png" alt="Everlasting Data Labs">
+    <div>
+      <h1>Everlasting Data Labs — Pure-HTTP MCP Servers (v1.1)</h1>
+      <p class="lead">Five production, zero-browser Streamable HTTP (<code>/mcp</code>) &amp; REST intelligence servers on Apify Standby.</p>
+      <div class="badges">
+        <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite/badges/score.svg" alt="Everlasting Data Labs MCP connector">
+        </a>
+        <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=everlasting-data-labs&amp;version=latest">Official MCP Registry (6/6 Active)</a>
+        <span>·</span>
+        <a href="https://apify.com/everlasting_card">Apify Store Hub</a>
+        <span>·</span>
+        <a href="https://www.postman.com/everlasting-data-labs/everlasting-data-labs-mcp-pure-http-apis/overview">Postman Public Collection (37 Requests)</a>
+      </div>
+    </div>
+  </header>
+
+  <h2>Unified 5-Server Streamable HTTP Endpoint</h2>
+  <p>Connect all 5 live <code>v1.1</code> servers (16 tools) in one remote MCP connection using Apify OAuth or an <code>Authorization: Bearer YOUR_APIFY_API_TOKEN</code> header:</p>
+  <pre>https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp</pre>
+
+  <h2>Live v1.1 Remote MCP Servers &amp; Glama Connectors</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>1. App Store &amp; Google Play Reviews MCP</h3>
+      <p>Dual Apple App Store + pure-HTTP Google Play Store reviews, 5-star histograms, multi-country sweep, and version-regression pain-point alerts.</p>
+      <div><code>https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp</code></div>
+      <div class="links">
+        <a href="https://apify.com/everlasting_card/appstore-reviews-mcp">Apify Store</a>
+        <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/appstore-reviews-mcp">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/appstore-reviews-mcp/badges/score.svg" alt="App Store Reviews MCP connector">
+        </a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>2. Website Contact Info &amp; Schema.org JSON-LD MCP</h3>
+      <p>Depth-1 priority <code>/contact</code>, <code>/about</code>, <code>/imprint</code> crawl, Cloudflare <code>data-cfemail</code> XOR decoder, anti-junk email classifier, <code>/llms.txt</code>, and flat CRM columns.</p>
+      <div><code>https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp</code></div>
+      <div class="links">
+        <a href="https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp">Apify Store</a>
+        <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/website-contact-schema-jsonld-mcp">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/website-contact-schema-jsonld-mcp/badges/score.svg" alt="Website Contact Schema MCP connector">
+        </a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>3. Domain Tech-Stack, RDAP, DNS &amp; SSL MCP</h3>
+      <p>252 tech-stack fingerprints, RFC 9309 AI-crawler checks (<code>GPTBot</code>/<code>ClaudeBot</code>/<code>PerplexityBot</code> + <code>/llms.txt</code>), A–F Email &amp; HTTP Security grades, IANA RDAP, and TLS audit.</p>
+      <div><code>https://everlasting-card--domain-techstack-rdap-mcp.apify.actor/mcp</code></div>
+      <div class="links">
+        <a href="https://apify.com/everlasting_card/domain-techstack-rdap-mcp">Apify Store</a>
+        <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/domain-techstack-rdap-mcp">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/domain-techstack-rdap-mcp/badges/score.svg" alt="Domain Techstack RDAP MCP connector">
+        </a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>4. PDF to LLM Markdown, Tables &amp; RAG Chunks MCP</h3>
+      <p>2-column academic and financial layout de-interleaving, citations/DOIs/key-value pairs, JSON/CSV table extraction, and token-aware semantic <code>ragChunks[]</code>.</p>
+      <div><code>https://everlasting-card--pdf-to-markdown-tables-mcp.apify.actor/mcp</code></div>
+      <div class="links">
+        <a href="https://apify.com/everlasting_card/pdf-to-markdown-tables-mcp">Apify Store</a>
+        <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/pdf-to-markdown-tables-mcp">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/pdf-to-markdown-tables-mcp/badges/score.svg" alt="PDF to Markdown Tables MCP connector">
+        </a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>5. ATS Jobs &amp; Hiring Intent MCP (6 Engines)</h3>
+      <p>Six pure-HTTP ATS engines (Greenhouse, Ashby, Lever, SmartRecruiters, Workable v3, Recruitee) with AI/Enterprise/Security hiring-intent flags and median salary stats.</p>
+      <div><code>https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp</code></div>
+      <div class="links">
+        <a href="https://apify.com/everlasting_card/ats-hiring-intent-mcp">Apify Store</a>
+        <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/ats-hiring-intent-mcp">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/ats-hiring-intent-mcp/badges/score.svg" alt="ATS Hiring Intent MCP connector">
+        </a>
+      </div>
+    </article>
+  </div>
+
+  <h2>Quickstart (Claude Code / Cursor / VS Code / n8n)</h2>
+  <pre>claude mcp add --transport http everlasting-data-suite \
+  "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp" \
+  --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"</pre>
+
+  <footer>
+    Everlasting Data Labs · MIT Docs &amp; Manifests: <a href="https://github.com/everlasting-data-labs/apify-mcp-servers">github.com/everlasting-data-labs/apify-mcp-servers</a> · Glama Suite Connector: <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite">io.github.everlasting-data-labs/apify-intelligence-suite</a>
+  </footer>
+</main>
+</body>
+</html>
