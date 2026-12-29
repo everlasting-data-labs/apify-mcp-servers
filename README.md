@@ -46,6 +46,17 @@ Authorization: Bearer YOUR_APIFY_API_TOKEN
 
 ## Client Quickstart Configs
 
+### 0. Claude Code Plugin Marketplace (1-Command Install)
+
+Install the unified 5-server suite (or any individual server) directly from this repository's native Claude Code marketplace (`.claude-plugin/marketplace.json`):
+
+```bash
+claude plugin marketplace add everlasting-data-labs/apify-mcp-servers
+claude plugin install everlasting-data-suite@everlasting-data-labs
+```
+
+Individual single-server plugins are also available (`appstore-reviews-mcp`, `website-contact-schema-jsonld-mcp`, `domain-techstack-rdap-mcp`, `pdf-to-markdown-tables-mcp`, `ats-hiring-intent-mcp`).
+
 ### 1. Claude Code CLI (1-Line Install)
 
 Connect the unified 5-server suite:

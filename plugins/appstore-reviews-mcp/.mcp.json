@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "appstore-reviews-mcp": {
+      "type": "http",
+      "url": "https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.apify_api_token}"
+      }
+    }
+  }
+}

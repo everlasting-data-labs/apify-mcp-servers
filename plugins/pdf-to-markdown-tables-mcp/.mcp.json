@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pdf-to-markdown-tables-mcp": {
+      "type": "http",
+      "url": "https://everlasting-card--pdf-to-markdown-tables-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.apify_api_token}"
+      }
+    }
+  }
+}

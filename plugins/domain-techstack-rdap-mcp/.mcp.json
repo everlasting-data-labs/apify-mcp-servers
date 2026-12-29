@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "domain-techstack-rdap-mcp": {
+      "type": "http",
+      "url": "https://everlasting-card--domain-techstack-rdap-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.apify_api_token}"
+      }
+    }
+  }
+}

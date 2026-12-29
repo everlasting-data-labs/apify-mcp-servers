@@ -1,0 +1,33 @@
+{
+  "name": "everlasting-data-suite",
+  "version": "1.1.0",
+  "description": "All 5 live pure-HTTP Apify MCP servers (16 tools): App Store/Google Play reviews, Website Contacts & JSON-LD, 252-tech Domain RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.",
+  "author": {
+    "name": "Everlasting Data Labs",
+    "url": "https://github.com/everlasting-data-labs"
+  },
+  "homepage": "https://everlasting-data-labs.github.io/apify-mcp-servers/",
+  "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "apify",
+    "web-scraping",
+    "app-store",
+    "google-play",
+    "rdap",
+    "pdf",
+    "ats",
+    "hiring-signals"
+  ],
+  "userConfig": {
+    "apify_api_token": {
+      "type": "string",
+      "title": "Apify API Token",
+      "description": "Apify API token from https://console.apify.com/settings/integrations ($5/mo free credits included; prepaid x402/MPP tokens also available at https://agi.apify.com).",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "mcpServers": "./.mcp.json"
+}

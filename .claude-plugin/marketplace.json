@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "everlasting-data-labs",
+  "version": "1.1.0",
+  "description": "Five zero-browser, pure-HTTP Streamable HTTP MCP intelligence servers hosted on Apify Standby (usage-billed Pay-Per-Event; $5/mo free credits included).",
+  "owner": {
+    "name": "Everlasting Data Labs",
+    "url": "https://github.com/everlasting-data-labs"
+  },
+  "plugins": [
+    {
+      "name": "everlasting-data-suite",
+      "version": "1.1.0",
+      "description": "All 5 live pure-HTTP Apify MCP servers (16 tools): App Store/Google Play reviews, Website Contacts & JSON-LD, 252-tech Domain RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.",
+      "author": {
+        "name": "Everlasting Data Labs",
+        "url": "https://github.com/everlasting-data-labs"
+      },
+      "homepage": "https://everlasting-data-labs.github.io/apify-mcp-servers/",
+      "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+      "license": "MIT",
+      "category": "data-extraction",
+      "keywords": [
+        "mcp",
+        "apify",
+        "web-scraping",
+        "app-store",
+        "google-play",
+        "rdap",
+        "pdf",
+        "ats",
+        "hiring-signals"
+      ],
+      "source": "./"
+    },
+    {
+      "name": "appstore-reviews-mcp",
+      "version": "1.1.0",
+      "description": "Dual Apple App Store & pure-HTTP Google Play Store reviews, 5-star histograms, multi-country sweep, and version-regression pain-point alerts.",
+      "author": {
+        "name": "Everlasting Data Labs",
+        "url": "https://github.com/everlasting-data-labs"
+      },
+      "homepage": "https://apify.com/everlasting_card/appstore-reviews-mcp",
+      "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+      "license": "MIT",
+      "category": "data-extraction",
+      "keywords": [
+        "app-store",
+        "google-play",
+        "reviews",
+        "aso",
+        "mcp",
+        "apify"
+      ],
+      "source": "./plugins/appstore-reviews-mcp"
+    },
+    {
+      "name": "website-contact-schema-jsonld-mcp",
+      "version": "1.1.0",
+      "description": "Depth-1 priority /contact, /about, /imprint crawl, Cloudflare data-cfemail XOR decoder, anti-junk email classifier, /llms.txt, and Schema.org JSON-LD extraction.",
+      "author": {
+        "name": "Everlasting Data Labs",
+        "url": "https://github.com/everlasting-data-labs"
+      },
+      "homepage": "https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp",
+      "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+      "license": "MIT",
+      "category": "data-extraction",
+      "keywords": [
+        "contacts",
+        "emails",
+        "json-ld",
+        "schema-org",
+        "llms-txt",
+        "mcp",
+        "apify"
+      ],
+      "source": "./plugins/website-contact-schema-jsonld-mcp"
+    },
+    {
+      "name": "domain-techstack-rdap-mcp",
+      "version": "1.1.0",
+      "description": "252 web tech-stack fingerprints, RFC 9309 AI-crawler checks (GPTBot/ClaudeBot/PerplexityBot + /llms.txt), A-F Email & HTTP Security grades, IANA RDAP, and TLS audits.",
+      "author": {
+        "name": "Everlasting Data Labs",
+        "url": "https://github.com/everlasting-data-labs"
+      },
+      "homepage": "https://apify.com/everlasting_card/domain-techstack-rdap-mcp",
+      "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+      "license": "MIT",
+      "category": "security",
+      "keywords": [
+        "domain",
+        "tech-stack",
+        "rdap",
+        "dns",
+        "ssl",
+        "osint",
+        "mcp",
+        "apify"
+      ],
+      "source": "./plugins/domain-techstack-rdap-mcp"
+    },
+    {
+      "name": "pdf-to-markdown-tables-mcp",
+      "version": "1.1.0",
+      "description": "Convert public PDF URLs with 2-column academic/financial layout de-interleaving, citations/DOIs/key-value extraction, JSON/CSV tables, and token-aware semantic ragChunks[].",
+      "author": {
+        "name": "Everlasting Data Labs",
+        "url": "https://github.com/everlasting-data-labs"
+      },
+      "homepage": "https://apify.com/everlasting_card/pdf-to-markdown-tables-mcp",
+      "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+      "license": "MIT",
+      "category": "documents",
+      "keywords": [
+        "pdf",
+        "markdown",
+        "tables",
+        "rag",
+        "document-extraction",
+        "mcp",
+        "apify"
+      ],
+      "source": "./plugins/pdf-to-markdown-tables-mcp"
+    },
+    {
+      "name": "ats-hiring-intent-mcp",
+      "version": "1.1.0",
+      "description": "Live ATS jobs and hiring-velocity signals across 6 pure-HTTP engines (Greenhouse, Ashby, Lever, SmartRecruiters, Workable v3, Recruitee) with AI/Enterprise/Security flags & median salary.",
+      "author": {
+        "name": "Everlasting Data Labs",
+        "url": "https://github.com/everlasting-data-labs"
+      },
+      "homepage": "https://apify.com/everlasting_card/ats-hiring-intent-mcp",
+      "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+      "license": "MIT",
+      "category": "data-extraction",
+      "keywords": [
+        "ats",
+        "greenhouse",
+        "lever",
+        "ashby",
+        "smartrecruiters",
+        "workable",
+        "recruitee",
+        "jobs",
+        "mcp",
+        "apify"
+      ],
+      "source": "./plugins/ats-hiring-intent-mcp"
+    }
+  ]
+}

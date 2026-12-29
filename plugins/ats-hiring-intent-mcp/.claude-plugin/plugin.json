@@ -1,0 +1,34 @@
+{
+  "name": "ats-hiring-intent-mcp",
+  "version": "1.1.0",
+  "description": "Live ATS jobs and hiring-velocity signals across 6 pure-HTTP engines (Greenhouse, Ashby, Lever, SmartRecruiters, Workable v3, Recruitee) with AI/Enterprise/Security flags & median salary.",
+  "author": {
+    "name": "Everlasting Data Labs",
+    "url": "https://github.com/everlasting-data-labs"
+  },
+  "homepage": "https://apify.com/everlasting_card/ats-hiring-intent-mcp",
+  "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "ats",
+    "greenhouse",
+    "lever",
+    "ashby",
+    "smartrecruiters",
+    "workable",
+    "recruitee",
+    "jobs",
+    "mcp",
+    "apify"
+  ],
+  "userConfig": {
+    "apify_api_token": {
+      "type": "string",
+      "title": "Apify API Token",
+      "description": "Apify API token from https://console.apify.com/settings/integrations ($5/mo free credits included; prepaid x402/MPP tokens also available at https://agi.apify.com).",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "mcpServers": "./.mcp.json"
+}
