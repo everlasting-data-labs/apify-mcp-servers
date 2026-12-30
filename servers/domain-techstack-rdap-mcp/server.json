@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.everlasting-data-labs/domain-techstack-rdap-mcp",
   "title": "Domain Tech-Stack, RDAP, DNS & SSL Intelligence MCP",
-  "description": "80+ web tech fingerprints, IANA RDAP registration/age, DNS SPF/DMARC/SaaS TXT, and TLS audits.",
-  "version": "1.0.0",
+  "description": "252 tech rules, AI-crawler readiness (GPTBot/llms.txt), A-F security grades, IANA RDAP & TLS audit.",
+  "version": "1.1.0",
   "websiteUrl": "https://apify.com/everlasting_card/domain-techstack-rdap-mcp",
   "remotes": [
     {

@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.everlasting-data-labs/apify-intelligence-suite",
   "title": "Everlasting Data Labs MCP Suite (5 Live Apify Servers)",
-  "description": "5 live MCP servers: App Store reviews, Website Contacts/JSON-LD, Domain RDAP, PDF & ATS jobs.",
-  "version": "1.0.0",
+  "description": "5 pure-HTTP MCP servers: Apple/Play reviews, Contacts/JSON-LD, 252-tech RDAP, 2-col PDF & 6-ATS.",
+  "version": "1.1.0",
   "websiteUrl": "https://apify.com/everlasting_card",
   "remotes": [
     {

@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.everlasting-data-labs/website-contact-schema-jsonld-mcp",
   "title": "Website Contact Info, Socials & Schema.org JSON-LD MCP",
-  "description": "Extract role-classified business emails, socials, Schema.org JSON-LD, OpenGraph & B2B CTAs.",
-  "version": "1.0.0",
+  "description": "Depth-1 /contact crawl, Cloudflare XOR email decoder, anti-junk emails, Schema.org JSON-LD & CRM.",
+  "version": "1.1.0",
   "websiteUrl": "https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp",
   "remotes": [
     {

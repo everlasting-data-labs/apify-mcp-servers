@@ -1,13 +1,14 @@
 # Everlasting Data Labs — Live Pure-HTTP MCP & REST Intelligence Servers (`v1.1`)
 
-[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-6%2F6_Active-2ea44f)](https://registry.modelcontextprotocol.io/v0.1/servers?search=everlasting-data-labs&version=latest)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-v1.1.0_6%2F6_Active-2ea44f)](https://registry.modelcontextprotocol.io/v0.1/servers?search=everlasting-data-labs&version=latest)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite)
+[![Dify Marketplace](https://img.shields.io/badge/Dify_Marketplace-Live_Plugin-155eef)](https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite)
 [![Transport](https://img.shields.io/badge/Transport-Streamable_HTTP_%2Fmcp-0969da)](#client-quickstart-configs)
 [![Apify Publisher](https://img.shields.io/badge/Apify_Store-everlasting__card-ff9013)](https://apify.com/everlasting_card)
 [![Postman Public Collection](https://img.shields.io/badge/Postman-37_Live_Requests-ff6c37)](https://www.postman.com/everlasting-data-labs/everlasting-data-labs-mcp-pure-http-apis/overview)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Five zero-browser, pure-HTTP **Model Context Protocol (MCP) Streamable HTTP (`/mcp`)** and REST intelligence servers hosted on Apify Standby ([`everlasting_card`](https://apify.com/everlasting_card)), published on the **Official MCP Registry** (`io.github.everlasting-data-labs/*`), and independently scored on [**Glama Remote Connectors**](https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite).
+Five zero-browser, pure-HTTP **Model Context Protocol (MCP) Streamable HTTP (`/mcp`)** and REST intelligence servers hosted on Apify Standby ([`everlasting_card`](https://apify.com/everlasting_card)), published on the **Official MCP Registry** (`io.github.everlasting-data-labs/*`, `v1.1.0`), live on the [**Dify Plugin Marketplace**](https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite), and independently scored on [**Glama Remote Connectors**](https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite).
 
 - **Zero headless browser overhead:** Sub-second pure-HTTP execution (no Playwright/Chromium timeouts, no residential proxy fees).
 - **One unified endpoint or individual Standby servers:** Connect all 5 live servers at once via Apify's unified MCP gateway (`https://mcp.apify.com/?tools=...`), or point directly at any individual Standby `/mcp` endpoint.
@@ -285,8 +286,9 @@ curl -sS -X POST https://everlasting-card--domain-techstack-rdap-mcp.apify.actor
 - **Official MCP Registry (6/6 Active):** [registry.modelcontextprotocol.io/v0.1/servers?search=everlasting-data-labs&version=latest](https://registry.modelcontextprotocol.io/v0.1/servers?search=everlasting-data-labs&version=latest)
 - **Postman Public API Network (37 Live Requests + Saved Examples):** [Everlasting Data Labs Public Workspace](https://www.postman.com/everlasting-data-labs/everlasting-data-labs-mcp-pure-http-apis/overview)
 - **Apify Publisher Hub:** [apify.com/everlasting_card](https://apify.com/everlasting_card)
-- **Dify Tool Plugin (`everlasting_data_mcp_suite`):** [everlasting-data-labs/everlasting-data-dify-plugin](https://github.com/everlasting-data-labs/everlasting-data-dify-plugin) ([Marketplace PR #4617](https://github.com/langgenius/dify-plugins/pull/4617))
-- **Manifest Source:** All 6 validated Official MCP Registry `server.json` files live under [`servers/`](./servers/) and are published via [GitHub Actions OIDC](./.github/workflows/publish-mcp.yml).
+- **Dify Plugin Marketplace (LIVE):** [marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite](https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite) ([Plugin Source](https://github.com/everlasting-data-labs/everlasting-data-dify-plugin))
+- **TensorBlock MCP Index (LIVE):** [tensorblock.co/mcp/servers/github-everlasting-data-labs-apify-mcp-servers-5b14dbc1](https://tensorblock.co/mcp/servers/github-everlasting-data-labs-apify-mcp-servers-5b14dbc1)
+- **Manifest Source:** All 6 validated Official MCP Registry `v1.1.0` `server.json` files live under [`servers/`](./servers/) and are published via [GitHub Actions OIDC](./.github/workflows/publish-mcp.yml).
 
 ## License
 

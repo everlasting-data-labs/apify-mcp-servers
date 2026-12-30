@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.everlasting-data-labs/pdf-to-markdown-tables-mcp",
   "title": "PDF to LLM Markdown, Tables & RAG Chunks MCP",
-  "description": "Convert public PDF URLs to layout-aware Markdown, structured tables (JSON/CSV), and RAG chunks.",
-  "version": "1.0.0",
+  "description": "2-col academic/invoice PDF de-interleaving, citations/DOIs, JSON/CSV tables & semantic RAG chunks.",
+  "version": "1.1.0",
   "websiteUrl": "https://apify.com/everlasting_card/pdf-to-markdown-tables-mcp",
   "remotes": [
     {

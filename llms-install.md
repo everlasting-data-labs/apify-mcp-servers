@@ -10,7 +10,7 @@ Ask the user for their **Apify API Token** (`APIFY_API_TOKEN`):
 
 ## Step 1: Add to Cline's MCP Settings (`cline_mcp_settings.json`)
 
-Add the unified 5-server remote Streamable HTTP MCP endpoint (16 tools covering iOS App Store reviews, Website Contacts & Schema.org JSON-LD, Domain Tech-Stack/RDAP/DNS/SSL, PDF-to-Markdown/Tables, and Greenhouse/Lever/Ashby ATS hiring intent) to `cline_mcp_settings.json`:
+Add the unified 5-server remote Streamable HTTP MCP endpoint (16 tools covering dual Apple App Store & Google Play reviews, depth-1 Website Contacts & Schema.org JSON-LD, 252-tech Domain RDAP/DNS/SSL/AI-crawler readiness, 2-column PDF-to-Markdown/Tables/RAG chunks, and 6-engine ATS hiring intent) to `cline_mcp_settings.json`:
 
 ```json
 {

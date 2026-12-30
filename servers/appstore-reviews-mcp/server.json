@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.everlasting-data-labs/appstore-reviews-mcp",
-  "title": "iOS App Store Reviews & Pain-Point Analyzer MCP",
-  "description": "Multi-country iOS App Store reviews, 5-star histograms, bug clusters, and churn-risk signals.",
-  "version": "1.0.0",
+  "title": "App Store & Google Play Reviews Analyzer MCP",
+  "description": "Dual Apple App Store & Google Play reviews, 5-star histograms, multi-country sweep & regressions.",
+  "version": "1.1.0",
   "websiteUrl": "https://apify.com/everlasting_card/appstore-reviews-mcp",
   "remotes": [
     {

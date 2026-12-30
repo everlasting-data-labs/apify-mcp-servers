@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.everlasting-data-labs/ats-hiring-intent-mcp",
-  "title": "ATS Jobs & Hiring Intent MCP (Greenhouse, Lever, Ashby)",
-  "description": "Live Greenhouse, Lever & Ashby jobs, ATS auto-detection, and B2B hiring-velocity signals via MCP.",
-  "version": "1.0.0",
+  "title": "ATS Jobs & Hiring Intent MCP (6 Pure-HTTP Engines)",
+  "description": "6 ATS engines (Greenhouse, Ashby, Lever, SmartRecruiters, Workable, Recruitee), intent & salaries.",
+  "version": "1.1.0",
   "websiteUrl": "https://apify.com/everlasting_card/ats-hiring-intent-mcp",
   "remotes": [
     {
