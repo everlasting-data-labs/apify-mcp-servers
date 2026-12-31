@@ -34,14 +34,17 @@
   <header>
     <img class="logo" src="https://raw.githubusercontent.com/everlasting-data-labs/apify-mcp-servers/main/assets/logo.png" alt="Everlasting Data Labs">
     <div>
-      <h1>Everlasting Data Labs — Pure-HTTP MCP Servers (v1.1)</h1>
-      <p class="lead">Five production, zero-browser Streamable HTTP (<code>/mcp</code>) &amp; REST intelligence servers on Apify Standby.</p>
+      <h1>Everlasting Data Labs — Pure-HTTP MCP Servers (v1.2.1)</h1>
+      <p class="lead">Five production, zero-browser Streamable HTTP (<code>/mcp</code>) &amp; REST intelligence servers on Apify Standby with transparent v1.2.1 Pay-Per-Event pricing.</p>
       <div class="badges">
         <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite">
           <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite/badges/score.svg" alt="Everlasting Data Labs MCP connector">
         </a>
         <a href="https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite">
-          <img src="https://img.shields.io/badge/Dify_Marketplace-Live_Plugin-155eef" alt="Dify Marketplace Live Plugin">
+          <img src="https://img.shields.io/badge/Dify_Marketplace-v0.2.0_Live-155eef" alt="Dify Marketplace v0.2.0 Live Plugin">
+        </a>
+        <a href="https://n8n.io/workflows/26864">
+          <img src="https://img.shields.io/badge/n8n_Template-%2326864_ATS_Alerts-ea4b71" alt="n8n Workflow Template 26864">
         </a>
         <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=everlasting-data-labs&amp;version=latest">Official MCP Registry (v1.1.0 · 6/6 Active)</a>
         <span>·</span>
@@ -119,13 +122,31 @@
     </article>
   </div>
 
+  <h2>Workflow &amp; Agent Ecosystem (Dify v0.2.0 &amp; n8n #26864)</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Dify Marketplace Plugin (v0.2.0 Live)</h3>
+      <p>Install all 5 pure-HTTP intelligence tools (App Store + Google Play reviews, Website Contacts &amp; JSON-LD, Domain Tech-Stack/RDAP, PDF-to-Markdown Tables, 6-engine ATS Hiring Intent) directly inside Dify Workflows &amp; Agents.</p>
+      <div class="links">
+        <a href="https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite">Install on Dify Marketplace -&gt;</a>
+      </div>
+    </article>
+    <article class="card">
+      <h3>n8n Automated ATS Hiring Alerts (#26864)</h3>
+      <p>Import our free official n8n workflow template to monitor Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee boards on a schedule and push hiring surge alerts into Slack or CRM.</p>
+      <div class="links">
+        <a href="https://n8n.io/workflows/26864">Import n8n Workflow #26864 -&gt;</a>
+      </div>
+    </article>
+  </div>
+
   <h2>Quickstart (Claude Code / Cursor / VS Code / n8n)</h2>
   <pre>claude mcp add --transport http everlasting-data-suite \
   "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp" \
   --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"</pre>
 
   <footer>
-    Everlasting Data Labs · MIT Docs &amp; Manifests: <a href="https://github.com/everlasting-data-labs/apify-mcp-servers">github.com/everlasting-data-labs/apify-mcp-servers</a> · Dify Marketplace: <a href="https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite">everlasting_data_mcp_suite</a> · Glama Suite Connector: <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite">io.github.everlasting-data-labs/apify-intelligence-suite</a>
+    Everlasting Data Labs · MIT Docs &amp; Manifests: <a href="https://github.com/everlasting-data-labs/apify-mcp-servers">github.com/everlasting-data-labs/apify-mcp-servers</a> · Dify Marketplace (v0.2.0): <a href="https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite">everlasting_data_mcp_suite</a> · n8n Template: <a href="https://n8n.io/workflows/26864">n8n.io/workflows/26864</a> · Glama Suite Connector: <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite">io.github.everlasting-data-labs/apify-intelligence-suite</a>
   </footer>
 </main>
 </body>
