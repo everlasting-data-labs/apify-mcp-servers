@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ATS Jobs &amp; Hiring Intent MCP (6 Pure-HTTP Engines) — Everlasting Data Labs</title>
+  <meta name="description" content="Query live Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee job boards and extract B2B buying-intent signals over pure HTTP or Streamable HTTP MCP.">
+  <style>
+    :root { --bg: #0b1120; --card: #111a2e; --border: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent2: #34d399; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+    .btn { display: inline-block; padding: 0.6rem 1.1rem; border-radius: 8px; font-weight: 600; background: var(--accent); color: #0b1120; margin-right: 0.5rem; margin-bottom: 0.5rem; }
+    .btn.secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.25rem 0; }
+    pre { background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; overflow-x: auto; font-size: 0.9rem; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.95rem; }
+    th, td { border-bottom: 1px solid var(--border); padding: 0.55rem 0.6rem; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="../">&larr; All Everlasting Data Labs MCP Servers</a></p>
+    <h1>ATS Jobs &amp; Hiring Intent MCP (6 Pure-HTTP Engines)</h1>
+    <p>Extract normalized live career-board openings and account-level B2B buying-intent signals from <strong>Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee</strong> over pure HTTP JSON—no headless browsers, no residential proxies, sub-5-second runs, and 4 read-only annotated MCP tools.</p>
+
+    <div class="badge-row">
+      <a class="btn" href="https://apify.com/everlasting_card/ats-hiring-intent-mcp">Open on Apify Store</a>
+      <a class="btn secondary" href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/ats-hiring-signals">Python Cookbook &amp; Agent Recipes</a>
+      <a class="btn secondary" href="../mcp/ats-hiring-intent-mcp/server-card.json">MCP Server Card (JSON)</a>
+    </div>
+
+    <div class="card">
+      <h2>Standby Streamable HTTP MCP Endpoint</h2>
+      <p>Endpoint: <code>https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp</code></p>
+      <p>Hosted Apify MCP Router: <code>https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp</code></p>
+      <pre><code>{
+  "mcpServers": {
+    "ats-hiring-intent": {
+      "url": "https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer &lt;YOUR_APIFY_API_TOKEN&gt;"
+      }
+    }
+  }
+}</code></pre>
+    </div>
+
+    <div class="card">
+      <h2>4 Read-Only MCP Tools (<code>readOnlyHint: true</code>)</h2>
+      <table>
+        <thead><tr><th>Tool</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td><code>search_ats_jobs</code></td><td>Filter live jobs across 6 ATS platforms by keyword, role category, seniority, remote flag, geography, or recency.</td></tr>
+          <tr><td><code>get_company_hiring_signals</code></td><td>Compute 0–100 hiring velocity, surge flags, <code>isHiringAI</code>, <code>isScalingEnterpriseSales</code>, <code>isHiringSecurityCompliance</code>, <code>isHiringDataInfra</code>, remote %, median USD salary, and tech stack demand.</td></tr>
+          <tr><td><code>detect_company_ats</code></td><td>Probe bare company domains or slugs in parallel across all 6 ATS platforms to find the active career board.</td></tr>
+          <tr><td><code>list_curated_companies</code></td><td>List 35 verified boards across <code>ai_leaders</code>, <code>dev_tools</code>, <code>fintech</code>, and <code>enterprise</code> packs.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Cookbook &amp; Workflow Recipes</h2>
+      <p>Clone or browse the MIT-licensed <a href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/ats-hiring-signals">ATS Hiring Signals Cookbook</a> for a zero-dependency Python SDK/CLI (CSV &amp; JSON export), Claude Desktop / Cursor / Windsurf configs, LangChain / LangGraph, CrewAI, OpenAI Agents SDK, Clay HTTP API enrichment columns, and an importable n8n hiring-surge alert workflow.</p>
+    </div>
+  </main>
+</body>
+</html>

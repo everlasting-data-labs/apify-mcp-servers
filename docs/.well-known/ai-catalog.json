@@ -1,0 +1,45 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "identifier": "https://everlasting-data-labs.github.io/apify-mcp-servers",
+    "displayName": "Everlasting Data Labs",
+    "documentationUrl": "https://everlasting-data-labs.github.io/apify-mcp-servers/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:everlasting-data-labs.github.io:mcp:ats-hiring-intent-mcp",
+      "displayName": "ATS Jobs & Hiring Intent MCP (6 Pure-HTTP Engines)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://everlasting-data-labs.github.io/apify-mcp-servers/mcp/ats-hiring-intent-mcp/server-card.json",
+      "description": "Live job postings and B2B hiring-intent signals across Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee."
+    },
+    {
+      "identifier": "urn:air:everlasting-data-labs.github.io:mcp:appstore-reviews-mcp",
+      "displayName": "App Store & Google Play Reviews Analyzer MCP",
+      "type": "application/mcp-server-card+json",
+      "url": "https://everlasting-data-labs.github.io/apify-mcp-servers/mcp/appstore-reviews-mcp/server-card.json",
+      "description": "Dual Apple App Store and Google Play reviews, 5-star histograms, multi-country sweep, and version regression alerts."
+    },
+    {
+      "identifier": "urn:air:everlasting-data-labs.github.io:mcp:website-contact-schema-jsonld-mcp",
+      "displayName": "Website Contact Info, Socials & Schema.org JSON-LD MCP",
+      "type": "application/mcp-server-card+json",
+      "url": "https://everlasting-data-labs.github.io/apify-mcp-servers/mcp/website-contact-schema-jsonld-mcp/server-card.json",
+      "description": "Depth-1 contact crawl, Cloudflare XOR email decoder, anti-junk email classifier, Schema.org JSON-LD, and CRM columns."
+    },
+    {
+      "identifier": "urn:air:everlasting-data-labs.github.io:mcp:domain-techstack-rdap-mcp",
+      "displayName": "Domain Tech-Stack, RDAP, DNS & SSL Intelligence MCP",
+      "type": "application/mcp-server-card+json",
+      "url": "https://everlasting-data-labs.github.io/apify-mcp-servers/mcp/domain-techstack-rdap-mcp/server-card.json",
+      "description": "252 tech-stack fingerprints, AI-crawler readiness (GPTBot/ClaudeBot/llms.txt), A-F security grades, IANA RDAP, and TLS audit."
+    },
+    {
+      "identifier": "urn:air:everlasting-data-labs.github.io:mcp:pdf-to-markdown-tables-mcp",
+      "displayName": "PDF to LLM Markdown, Tables & RAG Chunks MCP",
+      "type": "application/mcp-server-card+json",
+      "url": "https://everlasting-data-labs.github.io/apify-mcp-servers/mcp/pdf-to-markdown-tables-mcp/server-card.json",
+      "description": "2-column academic and invoice PDF de-interleaving, citations/DOIs, JSON/CSV tables, and semantic RAG chunks."
+    }
+  ]
+}
