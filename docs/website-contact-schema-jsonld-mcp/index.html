@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Contact Info, Cloudflare Email Decoder &amp; JSON-LD MCP — Everlasting Data Labs</title>
+  <meta name="description" content="Extract public business emails (with Cloudflare data-cfemail XOR decoding), phones, social profiles, Schema.org JSON-LD, and /llms.txt over pure HTTP or Streamable HTTP MCP.">
+  <style>
+    :root { --bg: #0b1120; --card: #111a2e; --border: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent2: #34d399; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.25rem; align-items: center; }
+    .btn { display: inline-block; padding: 0.6rem 1.1rem; border-radius: 8px; font-weight: 600; background: var(--accent); color: #0b1120; margin-right: 0.35rem; margin-bottom: 0.35rem; }
+    .btn.secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .callout { background: #0f2537; border: 1px solid #0284c7; border-left: 4px solid var(--accent2); border-radius: 10px; padding: 0.95rem 1.2rem; margin: 1.25rem 0; }
+    .callout strong { color: var(--accent2); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.25rem 0; }
+    h1 { margin: 0.35rem 0 0.75rem; font-size: 1.85rem; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: var(--accent); }
+    h3 { margin: 1.1rem 0 0.45rem; font-size: 1rem; color: #f8fafc; }
+    pre { background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; overflow-x: auto; font-size: 0.86rem; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent2); }
+    pre code { color: #e2e8f0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.93rem; }
+    th, td { border-bottom: 1px solid var(--border); padding: 0.55rem 0.6rem; text-align: left; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.4rem; }
+    footer { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.86rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="../">&larr; All Everlasting Data Labs MCP Servers</a></p>
+    <h1>Website Contact Info, Cloudflare Decoder &amp; Schema.org JSON-LD MCP</h1>
+    <p>Enrich company websites over pure HTTP (zero headless browsers, zero proxies, strict SSRF &amp; <code>robots.txt</code> compliance). Performs priority depth-1 subpage discovery (<code>/contact</code>, <code>/about</code>, <code>/team</code>, <code>/imprint</code>, <code>/legal</code>, <code>/privacy</code>, <code>/press</code>), decodes Cloudflare <code>data-cfemail</code> XOR obfuscation, separates <code>personal_work</code> vs <code>role_inbox</code> emails with anti-junk filtering, detects <code>/llms.txt</code>, and outputs flat CRM-ready columns plus flattened Schema.org JSON-LD.</p>
+
+    <div class="callout">
+      <strong>Start Free:</strong> Free Apify account includes <strong>$5/mo credits (no credit card required, ~1,500–5,000+ calls)</strong>. Transparent v1.2.1 Pay-Per-Event pricing: <code>$1.50 / 1K</code> enriched websites (Gold+ <code>$0.90 / 1K</code>) and <code>$0.003</code> (Gold+ <code>$0.0018</code>) per Standby MCP/REST call.
+    </div>
+
+    <div class="badge-row">
+      <a class="btn" href="https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp">Open on Apify Store</a>
+      <a class="btn secondary" href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/apify-mcp-suite-recipes">Python Cookbook &amp; Recipes</a>
+      <a class="btn secondary" href="../mcp/website-contact-schema-jsonld-mcp/server-card.json">MCP Server Card (JSON)</a>
+      <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/website-contact-schema-jsonld-mcp">
+        <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/website-contact-schema-jsonld-mcp/badges/score.svg" alt="Website Contact Schema MCP Glama score">
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>Live Public Example Tasks on Apify Store (1-Click Run)</h2>
+      <p>Explore live sample datasets or clone any ready-to-run workflow directly on Apify:</p>
+      <ul>
+        <li><a href="https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp/examples/extract-website-jsonld-schema-public-contacts"><strong>Extract Website JSON-LD Schema &amp; Public Contact Links</strong></a> — Homepage Schema.org JSON-LD, socials, contacts, and <code>/llms.txt</code> in flat CRM columns.</li>
+        <li><a href="https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp/examples/b2b-agency-lead-contact-social-enricher"><strong>Enrich B2B Leads with Website Contacts &amp; Social Links</strong></a> — Multi-domain lead enrichment with Cloudflare email decoding and LinkedIn/X/GitHub links.</li>
+        <li><a href="https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp/examples/ecommerce-jsonld-product-price-auditor"><strong>Audit Website Schema.org JSON-LD &amp; Structured Data</strong></a> — Fast homepage/product URL audit for Organization, Product, Offer, and OpenGraph markup.</li>
+        <li><a href="https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp/examples/saas-website-trust-compliance-extractor"><strong>Extract SaaS Website Trust, Legal &amp; AI Readiness Info</strong></a> — Depth-1 legal/privacy/imprint discovery, role inboxes, and <code>/llms.txt</code> readiness.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3 Read-Only MCP Tools (<code>readOnlyHint: true</code>)</h2>
+      <table>
+        <thead><tr><th>Tool</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td><code>extract_website_contacts</code></td><td>Crawl 1 website (homepage + priority contact/about/legal subpages) with Cloudflare email decoding, anti-junk hygiene, socials, and <code>/llms.txt</code>.</td></tr>
+          <tr><td><code>extract_schema_jsonld</code></td><td>Extract and flatten all Schema.org JSON-LD entities (<code>@graph</code>, Organization, Product, FAQPage) plus OpenGraph tags without subpage crawling.</td></tr>
+          <tr><td><code>batch_enrich_websites</code></td><td>Concurrently enrich up to 20 business domains with flat CRM columns, emails, phones, social URLs, CTA signals, and Schema.org metadata.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Ready-to-Copy Client &amp; SDK Configs</h2>
+
+      <h3>1. Claude Desktop (<code>claude_desktop_config.json</code>)</h3>
+      <pre><code>{
+  "mcpServers": {
+    "website-contact-schema-jsonld": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+      ]
+    }
+  }
+}</code></pre>
+
+      <h3>2. Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  "mcpServers": {
+    "website-contact-schema-jsonld": {
+      "url": "https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>3. Apify Hosted MCP Router &amp; Claude Code CLI</h3>
+      <pre><code>claude mcp add --transport http website-contact-schema-jsonld \
+  "https://mcp.apify.com/?tools=everlasting_card/website-contact-schema-jsonld-mcp" \
+  --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"</code></pre>
+
+      <h3>4. Python REST (Standby API — Stdlib Only)</h3>
+      <pre><code>import json, os, urllib.parse, urllib.request
+
+token = os.environ["APIFY_TOKEN"]
+qs = urllib.parse.urlencode({"urls": "stripe.com,apify.com,linear.app", "maxSubpages": "2"})
+req = urllib.request.Request(
+    f"https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/api/enrich?{qs}",
+    headers={"Authorization": f"Bearer {token}"},
+)
+with urllib.request.urlopen(req, timeout=60) as resp:
+    data = json.loads(resp.read().decode("utf-8"))
+for site in data["websites"]:
+    print(site["domain"], site["primaryEmail"], site["linkedinUrl"], f"llms.txt={site['hasLlmsTxt']}")</code></pre>
+
+      <h3>5. LangChain / LangGraph (<code>langchain-mcp-adapters</code>)</h3>
+      <pre><code>import asyncio, os
+from langchain_mcp_adapters.client import MultiServerMCPClient
+
+async def main():
+    client = MultiServerMCPClient({
+        "website_contacts": {
+            "transport": "streamable_http",
+            "url": "https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp",
+            "headers": {"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+        }
+    })
+    tools = await client.get_tools()
+    print([t.name for t in tools])
+
+asyncio.run(main())</code></pre>
+    </div>
+
+    <footer>
+      Everlasting Data Labs · <a href="../">Portal Home</a> · <a href="https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp">Apify Store</a> · <a href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/apify-mcp-suite-recipes">Python Cookbook</a>
+    </footer>
+  </main>
+</body>
+</html>

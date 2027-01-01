@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App Store &amp; Google Play Reviews MCP (Pure-HTTP + Regression Alerts) — Everlasting Data Labs</title>
+  <meta name="description" content="Extract Apple App Store (iOS) and Google Play Store (Android) reviews, 5-star histograms, multi-country sweeps, pain points, and version regression alerts over pure HTTP or Streamable HTTP MCP.">
+  <style>
+    :root { --bg: #0b1120; --card: #111a2e; --border: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent2: #34d399; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.25rem; align-items: center; }
+    .btn { display: inline-block; padding: 0.6rem 1.1rem; border-radius: 8px; font-weight: 600; background: var(--accent); color: #0b1120; margin-right: 0.35rem; margin-bottom: 0.35rem; }
+    .btn.secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .callout { background: #0f2537; border: 1px solid #0284c7; border-left: 4px solid var(--accent2); border-radius: 10px; padding: 0.95rem 1.2rem; margin: 1.25rem 0; }
+    .callout strong { color: var(--accent2); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.25rem 0; }
+    h1 { margin: 0.35rem 0 0.75rem; font-size: 1.85rem; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: var(--accent); }
+    h3 { margin: 1.1rem 0 0.45rem; font-size: 1rem; color: #f8fafc; }
+    pre { background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; overflow-x: auto; font-size: 0.86rem; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent2); }
+    pre code { color: #e2e8f0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.93rem; }
+    th, td { border-bottom: 1px solid var(--border); padding: 0.55rem 0.6rem; text-align: left; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.4rem; }
+    footer { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.86rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="../">&larr; All Everlasting Data Labs MCP Servers</a></p>
+    <h1>App Store &amp; Google Play Reviews Scraper + MCP</h1>
+    <p>Unified pure-HTTP scraper and Streamable HTTP MCP server for <strong>Google Play Store (Android)</strong> and <strong>Apple App Store (iOS)</strong>. Fetch deduplicated multi-country reviews, exact 5-star rating histograms, 12 pain-point themes, churn-risk &amp; feature-request flags, and automated <code>versionRegressionAlert</code> release teardowns at <strong>256 MB RAM</strong> with zero headless browsers and zero proxy pools.</p>
+
+    <div class="callout">
+      <strong>Start Free:</strong> Free Apify account includes <strong>$5/mo credits (no credit card required, ~1,500–5,000+ calls)</strong>. Transparent v1.2.1 Pay-Per-Event pricing: <code>$0.25 / 1K</code> reviews (Gold+ <code>$0.15 / 1K</code>), <code>$0.01</code> per pain-point report, and <code>$0.003</code> (Gold+ <code>$0.0018</code>) per Standby MCP/REST call.
+    </div>
+
+    <div class="badge-row">
+      <a class="btn" href="https://apify.com/everlasting_card/appstore-reviews-mcp">Open on Apify Store</a>
+      <a class="btn secondary" href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/apify-mcp-suite-recipes">Python Cookbook &amp; Recipes</a>
+      <a class="btn secondary" href="../mcp/appstore-reviews-mcp/server-card.json">MCP Server Card (JSON)</a>
+      <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/appstore-reviews-mcp">
+        <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/appstore-reviews-mcp/badges/score.svg" alt="App Store Reviews MCP Glama score">
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>Live Public Example Tasks on Apify Store (1-Click Run)</h2>
+      <p>Inspect live sample datasets or clone any ready-to-run task configuration directly on Apify:</p>
+      <ul>
+        <li><a href="https://apify.com/everlasting_card/appstore-reviews-mcp/examples/google-play-app-store-one-star-pain-points"><strong>Analyze Google Play &amp; App Store 1-Star User Pain Points</strong></a> — Cross-store 1★–2★ pain-point &amp; churn extraction across ChatGPT Android &amp; Notion iOS.</li>
+        <li><a href="https://apify.com/everlasting_card/appstore-reviews-mcp/examples/google-play-ios-1star-bug-churn-monitor"><strong>Monitor Google Play &amp; iOS 1-Star Bug &amp; Churn Reviews</strong></a> — High-urgency triage view surfacing crashes, billing bugs, and uninstall churn risks.</li>
+        <li><a href="https://apify.com/everlasting_card/appstore-reviews-mcp/examples/competitor-app-feature-request-extractor"><strong>Extract Competitor App Feature Requests &amp; Reviews</strong></a> — Mine 2★–4★ helpful reviews across US &amp; CA for roadmap gaps and praise themes.</li>
+        <li><a href="https://apify.com/everlasting_card/appstore-reviews-mcp/examples/mobile-app-release-regression-tracker"><strong>Track Mobile App Release Regressions Across Versions</strong></a> — Detect post-release rating drops and exact 5-star histograms across Android updates.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>5 Read-Only MCP Tools (<code>readOnlyHint: true</code>)</h2>
+      <table>
+        <thead><tr><th>Tool</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td><code>search_mobile_apps</code></td><td>Search both Google Play Store and Apple App Store in parallel to discover package IDs, numeric Apple IDs, star ratings, prices, and versions.</td></tr>
+          <tr><td><code>get_app_reviews</code></td><td>Fetch deduplicated cross-store reviews (auto-routing Google Play vs Apple) with rating, keyword, and recency filters plus urgency scores.</td></tr>
+          <tr><td><code>get_google_play_reviews</code></td><td>Pure-HTTP Android review extraction with per-review <code>appVersion</code>, helpful votes, developer replies, and multi-country deduplication.</td></tr>
+          <tr><td><code>extract_app_pain_points</code></td><td>Generate executive teardowns with exact 5-star histograms, ranked pain-point clusters, churn quotes, feature requests, and <code>versionRegressionAlert</code>.</td></tr>
+          <tr><td><code>search_ios_apps</code></td><td>Backwards-compatible alias for <code>search_mobile_apps</code> defaulting to Apple App Store.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Ready-to-Copy Client &amp; SDK Configs</h2>
+
+      <h3>1. Claude Desktop (<code>claude_desktop_config.json</code>)</h3>
+      <pre><code>{
+  "mcpServers": {
+    "appstore-reviews-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+      ]
+    }
+  }
+}</code></pre>
+
+      <h3>2. Cursor (<code>.cursor/mcp.json</code>)</h3>
+      <pre><code>{
+  "mcpServers": {
+    "appstore-reviews-mcp": {
+      "url": "https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}</code></pre>
+
+      <h3>3. Apify Hosted MCP Router &amp; Claude Code CLI</h3>
+      <pre><code>claude mcp add --transport http appstore-reviews-mcp \
+  "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp" \
+  --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"</code></pre>
+
+      <h3>4. Python REST (Standby API &amp; Batch Sync — Stdlib Only)</h3>
+      <pre><code>import json, os, urllib.parse, urllib.request
+
+token = os.environ["APIFY_TOKEN"]
+qs = urllib.parse.urlencode({
+    "apps": "com.openai.chatgpt,1232780281",
+    "countries": "us,gb",
+    "sampleSize": "40",
+})
+req = urllib.request.Request(
+    f"https://everlasting-card--appstore-reviews-mcp.apify.actor/api/pain-points?{qs}",
+    headers={"Authorization": f"Bearer {token}"},
+)
+with urllib.request.urlopen(req, timeout=60) as resp:
+    report = json.loads(resp.read().decode("utf-8"))
+for item in report["reports"]:
+    print(item["appName"], item["store"], item["versionRegressionAlert"]["alertLevel"])</code></pre>
+
+      <h3>5. LangChain / LangGraph (<code>langchain-mcp-adapters</code>)</h3>
+      <pre><code>import asyncio, os
+from langchain_mcp_adapters.client import MultiServerMCPClient
+
+async def main():
+    client = MultiServerMCPClient({
+        "appstore_reviews": {
+            "transport": "streamable_http",
+            "url": "https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp",
+            "headers": {"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+        }
+    })
+    tools = await client.get_tools()
+    print([t.name for t in tools])
+
+asyncio.run(main())</code></pre>
+    </div>
+
+    <footer>
+      Everlasting Data Labs · <a href="../">Portal Home</a> · <a href="https://apify.com/everlasting_card/appstore-reviews-mcp">Apify Store</a> · <a href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/apify-mcp-suite-recipes">Python Cookbook</a>
+    </footer>
+  </main>
+</body>
+</html>

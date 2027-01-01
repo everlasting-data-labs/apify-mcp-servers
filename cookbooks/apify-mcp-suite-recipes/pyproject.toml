@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apify-mcp-suite-recipes"
+version = "1.0.0"
+description = "Zero-dependency Python SDK, CLI, and LangChain/MCP recipes for Everlasting Data Labs' 4 Pure-HTTP MCP Suite Actors on Apify (App Store & Google Play Reviews, Website Contacts & JSON-LD, Domain Tech-Stack/RDAP/SSL, and PDF-to-Markdown Tables & RAG Chunks)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Everlasting Data Labs" }]
+keywords = [
+    "apify",
+    "mcp-server",
+    "appstore-reviews",
+    "google-play-reviews",
+    "website-contacts",
+    "json-ld",
+    "domain-techstack",
+    "rdap",
+    "pdf-to-markdown",
+    "rag",
+    "langchain",
+]
+dependencies = []
+
+[project.optional-dependencies]
+langchain = ["langchain-mcp-adapters>=0.1.0", "langchain-core>=0.3.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+apify-mcp-suite = "apify_mcp_suite.cli:main"
+
+[project.urls]
+Homepage = "https://everlasting-data-labs.github.io/apify-mcp-servers/"
+Repository = "https://github.com/everlasting-data-labs/apify-mcp-servers"
+ApifyStore = "https://apify.com/everlasting_card"
+
+[tool.setuptools.packages.find]
+include = ["apify_mcp_suite*"]
