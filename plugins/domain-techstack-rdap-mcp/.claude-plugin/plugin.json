@@ -1,8 +1,8 @@
 {
   "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
   "name": "domain-techstack-rdap-mcp",
-  "version": "1.2.0",
-  "description": "252 web tech-stack fingerprints, RFC 9309 AI-crawler checks (GPTBot/ClaudeBot/PerplexityBot + /llms.txt), A-F Email & HTTP Security grades, IANA RDAP, and TLS audits.",
+  "version": "1.3.0",
+  "description": "Zero-token OAuth 2.1 MCP server for 252 web tech-stack fingerprints, RFC 9309 AI-crawler checks (GPTBot/ClaudeBot/PerplexityBot + /llms.txt), A-F Email & HTTP Security grades, IANA RDAP, and TLS audits.",
   "author": {
     "name": "Everlasting Data Labs",
     "url": "https://github.com/everlasting-data-labs"
@@ -18,16 +18,8 @@
     "ssl",
     "osint",
     "mcp",
+    "oauth",
     "apify"
   ],
-  "userConfig": {
-    "apify_api_token": {
-      "type": "string",
-      "title": "Apify API Token",
-      "description": "Apify API token from https://console.apify.com/settings/integrations ($5/mo free credits included, no credit card required; prepaid x402/MPP tokens also available at https://agi.apify.com).",
-      "required": true,
-      "sensitive": true
-    }
-  },
   "mcpServers": "./.mcp.json"
 }

@@ -18,6 +18,15 @@ Powered by the pure-HTTP, zero-proxy Standby MCP & Pay-Per-Event Apify Actor [`e
 
 ---
 
+## 1-Click Zero-Token OAuth 2.1 MCP Install ($5/mo Free Credits — No API Key Copy-Paste)
+
+[![Add to Cursor](https://img.shields.io/badge/Cursor-1--Click_Install-111827?logo=cursor&logoColor=white)](https://cursor.com/install-mcp?name=ats-hiring-intent-mcp&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvYXRzLWhpcmluZy1pbnRlbnQtbWNwIn0%3D) [![Install in VS Code](https://img.shields.io/badge/VS_Code-1--Click_Install-007ACC?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=ats-hiring-intent-mcp&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fats-hiring-intent-mcp%22%7D)
+
+- **Primary Zero-Token OAuth 2.1 URL (Claude Desktop, Cursor, VS Code, Windsurf, ChatGPT):** `https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp`
+- **Claude Code CLI (Zero-Token 1-Liner):** `claude mcp add --transport http ats-hiring-intent-mcp "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp"`
+
+---
+
 ## Why Use Direct ATS Signals for RevOps & Recruiting?
 
 Job aggregators lag by days, strip department structure, and sit behind anti-bot walls. Public ATS JSON boards publish source-of-truth openings directly from company career pages, surfacing concrete buying-intent triggers:

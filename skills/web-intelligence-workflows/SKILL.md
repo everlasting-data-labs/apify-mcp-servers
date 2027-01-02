@@ -5,7 +5,7 @@ description: Chain Everlasting Data Labs pure-HTTP MCP tools (ATS hiring intent,
 
 # Web Intelligence MCP Workflows
 
-Use the `everlasting-data-suite` Streamable HTTP MCP tools (16 tools across 5 zero-browser Apify Standby servers; works on Apify's `$5/mo` free developer tier) to run deterministic web, market, and document intelligence pipelines directly inside Claude Code.
+Use the `everlasting-data-suite` Streamable HTTP MCP tools (18 read-only tools across 5 zero-browser Apify Standby servers) directly inside Claude Code. Authentication uses **zero-token RFC 7591 OAuth 2.1** via `https://mcp.apify.com/?tools=...` — sign in once in your browser to unlock Apify's **`$5/mo` free developer credits (no credit card required, ~1,500–5,000+ calls)** without copying an API token. For headless CI or autonomous pipelines, direct Standby endpoints (`https://everlasting-card--<slug>.apify.actor/mcp`) also accept `Authorization: Bearer <APIFY_API_TOKEN>` (or prepaid x402/MPP tokens at `https://agi.apify.com`).
 
 ## 1. B2B Account Qualification Pipeline
 

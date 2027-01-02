@@ -2,10 +2,7 @@
   "mcpServers": {
     "ats-hiring-intent-mcp": {
       "type": "http",
-      "url": "https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.apify_api_token}"
-      }
+      "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp"
     }
   }
 }

@@ -3,29 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Everlasting Data Labs — Live Pure-HTTP MCP &amp; REST Intelligence Servers</title>
-  <meta name="description" content="Five zero-browser, pure-HTTP Streamable HTTP MCP servers hosted on Apify Standby: App Store &amp; Google Play reviews, Website Contacts &amp; JSON-LD, Domain Tech-Stack/RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.">
+  <title>Everlasting Data Labs — Zero-Token OAuth 2.1 Pure-HTTP MCP Servers</title>
+  <meta name="description" content="1-click Cursor &amp; VS Code install for five zero-browser, pure-HTTP Streamable HTTP MCP servers on Apify OAuth 2.1 ($5/mo free credits, no API key copy-paste): App Store &amp; Google Play reviews, Website Contacts &amp; JSON-LD, Domain Tech-Stack/RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.">
   <style>
-    :root { --bg: #0b1120; --card: #111a2e; --border: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent2: #34d399; }
+    :root { --bg: #0b1120; --card: #111a2e; --border: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent2: #34d399; --vsc: #0ea5e9; }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    main { max-width: 1020px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    main { max-width: 1060px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
     header { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; }
     header img.logo { width: 64px; height: 64px; border-radius: 14px; }
     h1 { margin: 0; font-size: 1.75rem; }
     h2 { margin-top: 2.25rem; font-size: 1.25rem; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: .4rem; }
+    h3 { margin: 0 0 .45rem; font-size: 1.05rem; }
     p.lead { color: var(--muted); margin: .4rem 0 0; }
     .badges { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; align-items: center; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .hero-install { background: linear-gradient(135deg, #0f2537 0%, #111a2e 100%); border: 1px solid #0284c7; border-left: 4px solid var(--accent2); border-radius: 14px; padding: 1.25rem 1.4rem; margin: 1.25rem 0 1.75rem; }
+    .hero-install h2 { margin: 0 0 .5rem; border: none; padding: 0; color: #f8fafc; font-size: 1.2rem; }
+    .hero-install p { margin: 0 0 .85rem; color: #cbd5e1; font-size: .95rem; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: .5rem; margin: .7rem 0; align-items: center; }
+    .btn { display: inline-block; padding: .6rem 1.05rem; border-radius: 8px; font-weight: 600; font-size: .9rem; text-decoration: none; }
+    .btn.cursor { background: #f8fafc; color: #0f172a; }
+    .btn.vscode { background: #007acc; color: #ffffff; }
+    .btn.secondary { background: transparent; color: var(--text); border: 1px solid #334155; }
+    .btn-sm { display: inline-block; padding: .36rem .72rem; border-radius: 7px; font-weight: 600; font-size: .8rem; text-decoration: none; }
+    .btn-sm.cursor { background: #f8fafc; color: #0f172a; }
+    .btn-sm.vscode { background: #007acc; color: #ffffff; }
+    .btn-sm.ghost { background: transparent; color: var(--accent); border: 1px solid #334155; }
+    .btn:hover, .btn-sm:hover { opacity: .9; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(305px, 1fr)); gap: 1rem; margin-top: 1rem; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.15rem; }
-    .card h3 { margin: 0 0 .45rem; font-size: 1.05rem; }
     .card p { margin: 0 0 .65rem; font-size: .92rem; color: var(--muted); }
-    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .84rem; }
+    .endpoint-box { margin: .4rem 0 .6rem; }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .83rem; }
     code { background: #0f172a; padding: .15rem .35rem; border-radius: 5px; color: var(--accent2); word-break: break-all; }
-    pre { background: #0f172a; border: 1px solid var(--border); padding: 1rem; border-radius: 10px; overflow-x: auto; color: #e2e8f0; }
+    pre { background: #020617; border: 1px solid var(--border); padding: .95rem; border-radius: 10px; overflow-x: auto; color: #e2e8f0; margin: .5rem 0 1rem; }
+    pre code { background: transparent; padding: 0; color: #e2e8f0; word-break: normal; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .links { display: flex; flex-wrap: wrap; gap: .75rem; font-size: .86rem; margin-top: .6rem; align-items: center; }
+    details { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: .9rem 1.1rem; margin-top: 1rem; }
+    summary { cursor: pointer; font-weight: 600; color: #f8fafc; }
     footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .86rem; }
   </style>
 </head>
@@ -34,8 +51,8 @@
   <header>
     <img class="logo" src="https://raw.githubusercontent.com/everlasting-data-labs/apify-mcp-servers/main/assets/logo.png" alt="Everlasting Data Labs">
     <div>
-      <h1>Everlasting Data Labs — Pure-HTTP MCP Servers (v1.2.1)</h1>
-      <p class="lead">Five production, zero-browser Streamable HTTP (<code>/mcp</code>) &amp; REST intelligence servers on Apify Standby with transparent v1.2.1 Pay-Per-Event pricing.</p>
+      <h1>Everlasting Data Labs — Pure-HTTP MCP Servers (v1.2.2)</h1>
+      <p class="lead">Five production, zero-browser Streamable HTTP MCP &amp; REST intelligence servers with <strong>Zero-Token RFC 7591 OAuth 2.1</strong> and transparent Pay-Per-Event pricing.</p>
       <div class="badges">
         <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite">
           <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite/badges/score.svg" alt="Everlasting Data Labs MCP connector">
@@ -46,84 +63,192 @@
         <a href="https://n8n.io/workflows/26864">
           <img src="https://img.shields.io/badge/n8n_Template-%2326864_ATS_Alerts-ea4b71" alt="n8n Workflow Template 26864">
         </a>
-        <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=everlasting-data-labs&amp;version=latest">Official MCP Registry (v1.1.0 · 6/6 Active)</a>
+        <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=everlasting-data-labs&amp;version=latest">Official MCP Registry (v1.2.0 · 6/6 Active)</a>
         <span>·</span>
         <a href="https://apify.com/everlasting_card">Apify Store Hub</a>
         <span>·</span>
-        <a href="https://www.postman.com/everlasting-data-labs/everlasting-data-labs-mcp-pure-http-apis/overview">Postman Public Collection (37 Requests)</a>
+        <a href="https://www.postman.com/everlasting-data-labs/everlasting-data-labs-mcp-pure-http-apis/overview">Postman Collection (37 Requests)</a>
       </div>
     </div>
   </header>
 
-  <h2>Unified 5-Server Streamable HTTP Endpoint</h2>
-  <p><strong>Free Apify account includes $5/mo credits (no credit card required, ~1,500–5,000+ calls).</strong> Connect all 5 live <code>v1.2.1</code> servers (18 read-only tools) in one remote MCP connection using Apify OAuth or an <code>Authorization: Bearer YOUR_APIFY_API_TOKEN</code> header:</p>
-  <pre>https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp</pre>
+  <section class="hero-install">
+    <h2>1-Click Zero-Token OAuth 2.1 Install — Unified 5-Server Suite (18 Read-Only Tools)</h2>
+    <p><strong>No API token copy-paste needed!</strong> Click below or paste the URL into Claude Desktop, Cursor, VS Code, Windsurf, or ChatGPT to sign in once via browser OAuth 2.1 and unlock Apify's <strong>$5/mo free developer credits (no credit card required, ~1,500–5,000+ calls/mo)</strong>.</p>
+    <div class="btn-row">
+      <a class="btn cursor" href="cursor://anysphere.cursor-deeplink/mcp/install?name=everlasting-data-suite&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvYXBwc3RvcmUtcmV2aWV3cy1tY3AsZXZlcmxhc3RpbmdfY2FyZC93ZWJzaXRlLWNvbnRhY3Qtc2NoZW1hLWpzb25sZC1tY3AsZXZlcmxhc3RpbmdfY2FyZC9kb21haW4tdGVjaHN0YWNrLXJkYXAtbWNwLGV2ZXJsYXN0aW5nX2NhcmQvcGRmLXRvLW1hcmtkb3duLXRhYmxlcy1tY3AsZXZlcmxhc3RpbmdfY2FyZC9hdHMtaGlyaW5nLWludGVudC1tY3AifQ%3D%3D">1-Click Install in Cursor (OAuth 2.1)</a>
+      <a class="btn vscode" href="vscode:mcp/install?%7B%22name%22%3A%22everlasting-data-suite%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fappstore-reviews-mcp%2Ceverlasting_card%2Fwebsite-contact-schema-jsonld-mcp%2Ceverlasting_card%2Fdomain-techstack-rdap-mcp%2Ceverlasting_card%2Fpdf-to-markdown-tables-mcp%2Ceverlasting_card%2Fats-hiring-intent-mcp%22%7D">1-Click Install in VS Code (OAuth 2.1)</a>
+      <a class="btn secondary" href="https://cursor.com/install-mcp?name=everlasting-data-suite&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvYXBwc3RvcmUtcmV2aWV3cy1tY3AsZXZlcmxhc3RpbmdfY2FyZC93ZWJzaXRlLWNvbnRhY3Qtc2NoZW1hLWpzb25sZC1tY3AsZXZlcmxhc3RpbmdfY2FyZC9kb21haW4tdGVjaHN0YWNrLXJkYXAtbWNwLGV2ZXJsYXN0aW5nX2NhcmQvcGRmLXRvLW1hcmtkb3duLXRhYmxlcy1tY3AsZXZlcmxhc3RpbmdfY2FyZC9hdHMtaGlyaW5nLWludGVudC1tY3AifQ%3D%3D">Cursor Web Redirect</a>
+      <a class="btn secondary" href="https://insiders.vscode.dev/redirect/mcp/install?name=everlasting-data-suite&amp;config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fappstore-reviews-mcp%2Ceverlasting_card%2Fwebsite-contact-schema-jsonld-mcp%2Ceverlasting_card%2Fdomain-techstack-rdap-mcp%2Ceverlasting_card%2Fpdf-to-markdown-tables-mcp%2Ceverlasting_card%2Fats-hiring-intent-mcp%22%7D">VS Code Web Redirect</a>
+    </div>
+    <pre><code>https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp</code></pre>
+    <p style="margin-bottom:.35rem;"><strong>Claude Code CLI (Zero-Token 1-Liner):</strong></p>
+    <pre style="margin-bottom:0;"><code>claude mcp add --transport http everlasting-data-suite &quot;https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp&quot;</code></pre>
+  </section>
 
-  <h2>Live v1.2.1 Remote MCP Servers, Dedicated Docs &amp; Glama Connectors</h2>
+  <h2>Individual Servers — 1-Click Cursor &amp; VS Code Deep Links (Zero-Token OAuth 2.1)</h2>
   <div class="grid">
     <article class="card">
-      <h3>1. <a href="./appstore-reviews-mcp/">App Store &amp; Google Play Reviews MCP</a></h3>
-      <p>Dual Apple App Store + pure-HTTP Google Play Store reviews, 5-star histograms, multi-country sweep, and version-regression pain-point alerts.</p>
-      <div><code>https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp</code></div>
+      <h3>1. <a href="./appstore-reviews-mcp/">App Store &amp; Google Play Reviews Analyzer MCP</a></h3>
+      <p>Dual Apple App Store and Google Play reviews, 5-star histograms, multi-country sweep, and version regression alerts.</p>
+      <div class="endpoint-box"><code>https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp</code></div>
+      <div class="btn-row">
+        <a class="btn-sm cursor" href="cursor://anysphere.cursor-deeplink/mcp/install?name=appstore-reviews-mcp&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvYXBwc3RvcmUtcmV2aWV3cy1tY3AifQ%3D%3D">1-Click Cursor</a>
+        <a class="btn-sm vscode" href="vscode:mcp/install?%7B%22name%22%3A%22appstore-reviews-mcp%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fappstore-reviews-mcp%22%7D">1-Click VS Code</a>
+        <a class="btn-sm ghost" href="https://insiders.vscode.dev/redirect/mcp/install?name=appstore-reviews-mcp&amp;config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fappstore-reviews-mcp%22%7D">VS Code Web</a>
+      </div>
       <div class="links">
-        <a href="./appstore-reviews-mcp/">Docs &amp; Configs</a>
+        <a href="./appstore-reviews-mcp/">Docs &amp; Quickstarts</a>
         <a href="https://apify.com/everlasting_card/appstore-reviews-mcp">Apify Store</a>
         <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/appstore-reviews-mcp">
-          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/appstore-reviews-mcp/badges/score.svg" alt="App Store Reviews MCP connector">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/appstore-reviews-mcp/badges/score.svg" alt="App Store &amp; Google Play Reviews MCP connector">
         </a>
       </div>
     </article>
-
     <article class="card">
-      <h3>2. <a href="./website-contact-schema-jsonld-mcp/">Website Contact Info &amp; Schema.org JSON-LD MCP</a></h3>
-      <p>Depth-1 priority <code>/contact</code>, <code>/about</code>, <code>/imprint</code> crawl, Cloudflare <code>data-cfemail</code> XOR decoder, anti-junk email classifier, <code>/llms.txt</code>, and flat CRM columns.</p>
-      <div><code>https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp</code></div>
+      <h3>2. <a href="./website-contact-schema-jsonld-mcp/">Website Contact Info, Socials &amp; Schema.org JSON-LD MCP</a></h3>
+      <p>Depth-1 contact crawl, Cloudflare XOR email decoder, anti-junk email classifier, Schema.org JSON-LD, and CRM columns.</p>
+      <div class="endpoint-box"><code>https://mcp.apify.com/?tools=everlasting_card/website-contact-schema-jsonld-mcp</code></div>
+      <div class="btn-row">
+        <a class="btn-sm cursor" href="cursor://anysphere.cursor-deeplink/mcp/install?name=website-contact-schema-jsonld-mcp&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvd2Vic2l0ZS1jb250YWN0LXNjaGVtYS1qc29ubGQtbWNwIn0%3D">1-Click Cursor</a>
+        <a class="btn-sm vscode" href="vscode:mcp/install?%7B%22name%22%3A%22website-contact-schema-jsonld-mcp%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fwebsite-contact-schema-jsonld-mcp%22%7D">1-Click VS Code</a>
+        <a class="btn-sm ghost" href="https://insiders.vscode.dev/redirect/mcp/install?name=website-contact-schema-jsonld-mcp&amp;config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fwebsite-contact-schema-jsonld-mcp%22%7D">VS Code Web</a>
+      </div>
       <div class="links">
-        <a href="./website-contact-schema-jsonld-mcp/">Docs &amp; Configs</a>
+        <a href="./website-contact-schema-jsonld-mcp/">Docs &amp; Quickstarts</a>
         <a href="https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp">Apify Store</a>
         <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/website-contact-schema-jsonld-mcp">
-          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/website-contact-schema-jsonld-mcp/badges/score.svg" alt="Website Contact Schema MCP connector">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/website-contact-schema-jsonld-mcp/badges/score.svg" alt="Website Contacts &amp; Schema JSON-LD MCP connector">
         </a>
       </div>
     </article>
-
     <article class="card">
-      <h3>3. <a href="./domain-techstack-rdap-mcp/">Domain Tech-Stack, RDAP, DNS &amp; SSL MCP</a></h3>
-      <p>252 tech-stack fingerprints, RFC 9309 AI-crawler checks (<code>GPTBot</code>/<code>ClaudeBot</code>/<code>PerplexityBot</code> + <code>/llms.txt</code>), A–F Email &amp; HTTP Security grades, IANA RDAP, and TLS audit.</p>
-      <div><code>https://everlasting-card--domain-techstack-rdap-mcp.apify.actor/mcp</code></div>
+      <h3>3. <a href="./domain-techstack-rdap-mcp/">Domain Tech-Stack, RDAP, DNS &amp; SSL Intelligence MCP</a></h3>
+      <p>252 tech-stack fingerprints, AI-crawler readiness (GPTBot/ClaudeBot/llms.txt), A-F security grades, IANA RDAP, and TLS audit.</p>
+      <div class="endpoint-box"><code>https://mcp.apify.com/?tools=everlasting_card/domain-techstack-rdap-mcp</code></div>
+      <div class="btn-row">
+        <a class="btn-sm cursor" href="cursor://anysphere.cursor-deeplink/mcp/install?name=domain-techstack-rdap-mcp&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvZG9tYWluLXRlY2hzdGFjay1yZGFwLW1jcCJ9">1-Click Cursor</a>
+        <a class="btn-sm vscode" href="vscode:mcp/install?%7B%22name%22%3A%22domain-techstack-rdap-mcp%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fdomain-techstack-rdap-mcp%22%7D">1-Click VS Code</a>
+        <a class="btn-sm ghost" href="https://insiders.vscode.dev/redirect/mcp/install?name=domain-techstack-rdap-mcp&amp;config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fdomain-techstack-rdap-mcp%22%7D">VS Code Web</a>
+      </div>
       <div class="links">
-        <a href="./domain-techstack-rdap-mcp/">Docs &amp; Configs</a>
+        <a href="./domain-techstack-rdap-mcp/">Docs &amp; Quickstarts</a>
         <a href="https://apify.com/everlasting_card/domain-techstack-rdap-mcp">Apify Store</a>
         <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/domain-techstack-rdap-mcp">
-          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/domain-techstack-rdap-mcp/badges/score.svg" alt="Domain Techstack RDAP MCP connector">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/domain-techstack-rdap-mcp/badges/score.svg" alt="Domain Tech-Stack, RDAP &amp; SSL MCP connector">
         </a>
       </div>
     </article>
-
     <article class="card">
       <h3>4. <a href="./pdf-to-markdown-tables-mcp/">PDF to LLM Markdown, Tables &amp; RAG Chunks MCP</a></h3>
-      <p>2-column academic and financial layout de-interleaving, citations/DOIs/key-value pairs, JSON/CSV table extraction, and token-aware semantic <code>ragChunks[]</code>.</p>
-      <div><code>https://everlasting-card--pdf-to-markdown-tables-mcp.apify.actor/mcp</code></div>
+      <p>2-column academic and invoice PDF de-interleaving, citations/DOIs, JSON/CSV tables, and semantic RAG chunks.</p>
+      <div class="endpoint-box"><code>https://mcp.apify.com/?tools=everlasting_card/pdf-to-markdown-tables-mcp</code></div>
+      <div class="btn-row">
+        <a class="btn-sm cursor" href="cursor://anysphere.cursor-deeplink/mcp/install?name=pdf-to-markdown-tables-mcp&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvcGRmLXRvLW1hcmtkb3duLXRhYmxlcy1tY3AifQ%3D%3D">1-Click Cursor</a>
+        <a class="btn-sm vscode" href="vscode:mcp/install?%7B%22name%22%3A%22pdf-to-markdown-tables-mcp%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fpdf-to-markdown-tables-mcp%22%7D">1-Click VS Code</a>
+        <a class="btn-sm ghost" href="https://insiders.vscode.dev/redirect/mcp/install?name=pdf-to-markdown-tables-mcp&amp;config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fpdf-to-markdown-tables-mcp%22%7D">VS Code Web</a>
+      </div>
       <div class="links">
-        <a href="./pdf-to-markdown-tables-mcp/">Docs &amp; Configs</a>
+        <a href="./pdf-to-markdown-tables-mcp/">Docs &amp; Quickstarts</a>
         <a href="https://apify.com/everlasting_card/pdf-to-markdown-tables-mcp">Apify Store</a>
         <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/pdf-to-markdown-tables-mcp">
-          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/pdf-to-markdown-tables-mcp/badges/score.svg" alt="PDF to Markdown Tables MCP connector">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/pdf-to-markdown-tables-mcp/badges/score.svg" alt="PDF to Markdown, Tables &amp; RAG MCP connector">
         </a>
       </div>
     </article>
-
     <article class="card">
-      <h3>5. <a href="./ats-hiring-intent-mcp/">ATS Jobs &amp; Hiring Intent MCP (6 Engines)</a></h3>
-      <p>Six pure-HTTP ATS engines (Greenhouse, Ashby, Lever, SmartRecruiters, Workable v3, Recruitee) with AI/Enterprise/Security hiring-intent flags and median salary stats.</p>
-      <div><code>https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp</code></div>
+      <h3>5. <a href="./ats-hiring-intent-mcp/">ATS Jobs &amp; Hiring Intent MCP (6 Pure-HTTP Engines)</a></h3>
+      <p>Live job postings and B2B hiring-intent signals across Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee.</p>
+      <div class="endpoint-box"><code>https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp</code></div>
+      <div class="btn-row">
+        <a class="btn-sm cursor" href="cursor://anysphere.cursor-deeplink/mcp/install?name=ats-hiring-intent-mcp&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvYXRzLWhpcmluZy1pbnRlbnQtbWNwIn0%3D">1-Click Cursor</a>
+        <a class="btn-sm vscode" href="vscode:mcp/install?%7B%22name%22%3A%22ats-hiring-intent-mcp%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fats-hiring-intent-mcp%22%7D">1-Click VS Code</a>
+        <a class="btn-sm ghost" href="https://insiders.vscode.dev/redirect/mcp/install?name=ats-hiring-intent-mcp&amp;config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fats-hiring-intent-mcp%22%7D">VS Code Web</a>
+      </div>
       <div class="links">
-        <a href="./ats-hiring-intent-mcp/">Docs &amp; Configs</a>
+        <a href="./ats-hiring-intent-mcp/">Docs &amp; Quickstarts</a>
         <a href="https://apify.com/everlasting_card/ats-hiring-intent-mcp">Apify Store</a>
         <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/ats-hiring-intent-mcp">
-          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/ats-hiring-intent-mcp/badges/score.svg" alt="ATS Hiring Intent MCP connector">
+          <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/ats-hiring-intent-mcp/badges/score.svg" alt="ATS Jobs &amp; Hiring Intent (6 Engines) MCP connector">
         </a>
       </div>
+    </article>
+  </div>
+
+  <h2>Copy-Paste Framework Quickstarts (Zero-Token IDE + Server-Side SDKs)</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Claude Desktop / ChatGPT / Windsurf (Zero-Token)</h3>
+      <p>Paste <code>https://mcp.apify.com/?tools=everlasting_card/&lt;slug&gt;</code> into <strong>Settings &rarr; Connectors</strong> (Claude / ChatGPT) or <code>mcp_config.json</code> (Windsurf). Browser OAuth 2.1 handles login automatically.</p>
+      <pre><code>{
+  "mcpServers": {
+    "everlasting-data-suite": {
+      "url": "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp"
+    }
+  }
+}</code></pre>
+    </article>
+
+    <article class="card">
+      <h3>Claude Code Plugin Marketplace (v1.3.0 · 8 Plugins · 7 Skills)</h3>
+      <p>Defaults cleanly to zero-token OAuth 2.1 alongside offline compliance CLI skills (<code>pci643</code>, <code>dora-roi-xbrl</code>, <code>matdecl-xml</code>, <code>carf-xml</code>, <code>soc2-evidence</code>, <code>mcp-http-probe</code>):</p>
+      <pre><code>claude plugin marketplace add everlasting-data-labs/apify-mcp-servers
+claude plugin install everlasting-data-suite@everlasting-data-labs
+claude plugin install everlasting-compliance-suite@everlasting-data-labs</code></pre>
+    </article>
+
+    <article class="card">
+      <h3>OpenAI Agents SDK (<code>MCPServerStreamableHttp</code>)</h3>
+      <pre><code>from agents import Agent, Runner
+from agents.mcp import MCPServerStreamableHttp
+import os
+
+async with MCPServerStreamableHttp(
+    name="ats-hiring-intent-mcp",
+    params={
+        "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp",
+        "headers": {"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    },
+) as server:
+    agent = Agent(name="RevOps Analyst", mcp_servers=[server])
+    res = await Runner.run(agent, "Compare vercel and linear hiring signals.")</code></pre>
+    </article>
+
+    <article class="card">
+      <h3>LangChain / LangGraph (<code>langchain-mcp-adapters</code>)</h3>
+      <pre><code>from langchain_mcp_adapters.client import MultiServerMCPClient
+import os
+
+client = MultiServerMCPClient({
+    "everlasting_suite": {
+        "transport": "streamable_http",
+        "url": "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp",
+        "headers": {"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+    }
+})
+tools = await client.get_tools()</code></pre>
+    </article>
+
+    <article class="card">
+      <h3>CrewAI (<code>MCPServerAdapter</code>)</h3>
+      <pre><code>from crewai import Agent
+from crewai_tools import MCPServerAdapter
+import os
+
+params = {
+    "url": "https://mcp.apify.com/?tools=everlasting_card/domain-techstack-rdap-mcp",
+    "transport": "streamable-http",
+    "headers": {"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+}
+with MCPServerAdapter(params) as mcp_tools:
+    analyst = Agent(role="Tech-Stack Auditor", goal="Audit domains", backstory="OSINT", tools=mcp_tools)</code></pre>
+    </article>
+
+    <article class="card">
+      <h3>n8n &amp; Make (HTTP Streamable MCP Node)</h3>
+      <p><strong>n8n MCP Client Tool:</strong> Transport <code>HTTP Streamable</code>, Endpoint <code>https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp</code>, Header Auth <code>Authorization: Bearer YOUR_APIFY_TOKEN</code>.</p>
+      <p><strong>Make HTTP Module:</strong> <code>POST</code> JSON-RPC 2.0 <code>tools/call</code> to the same URL (or <code>GET</code> Standby REST <code>/api/*</code>).</p>
+      <div class="links"><a href="https://n8n.io/workflows/26864">Import Official n8n Template #26864 &rarr;</a></div>
     </article>
   </div>
 
@@ -171,8 +296,8 @@
   <h2>Python Cookbooks &amp; Workflow Ecosystem</h2>
   <div class="grid">
     <article class="card">
-      <h3>4-Actor Suite Python Cookbook &amp; LangChain Recipes</h3>
-      <p>Zero-dependency Python SDK, CLI, runnable scripts, and LangChain Streamable HTTP recipes covering App Store/Google Play Reviews, Website Contacts &amp; JSON-LD, Domain Tech-Stack/RDAP, and PDF-to-Markdown Tables.</p>
+      <h3>4-Actor Suite Python Cookbook &amp; Framework Recipes</h3>
+      <p>Zero-dependency Python SDK, CLI, 1-click zero-token OAuth configs, OpenAI Agents SDK, LangChain/LangGraph, CrewAI, and n8n/Make recipes.</p>
       <div class="links">
         <a href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/apify-mcp-suite-recipes">Browse Suite Cookbook -&gt;</a>
       </div>
@@ -186,34 +311,32 @@
     </article>
     <article class="card">
       <h3>Dify Marketplace Plugin (v0.2.0 Live)</h3>
-      <p>Install all 5 pure-HTTP intelligence tools (App Store + Google Play reviews, Website Contacts &amp; JSON-LD, Domain Tech-Stack/RDAP, PDF-to-Markdown Tables, 6-engine ATS Hiring Intent) directly inside Dify Workflows &amp; Agents.</p>
+      <p>Install all 5 pure-HTTP intelligence tools directly inside Dify Workflows &amp; Agents.</p>
       <div class="links">
         <a href="https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite">Install on Dify Marketplace -&gt;</a>
       </div>
     </article>
     <article class="card">
       <h3>n8n Automated ATS Hiring Alerts (#26864)</h3>
-      <p>Import our free official n8n workflow template to monitor Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee boards on a schedule and push hiring surge alerts into Slack or CRM.</p>
+      <p>Import our free official n8n workflow template to monitor 6 ATS platforms on a schedule and push hiring surge alerts into Slack or CRM.</p>
       <div class="links">
         <a href="https://n8n.io/workflows/26864">Import n8n Workflow #26864 -&gt;</a>
       </div>
     </article>
   </div>
 
-  <h2>Claude Code Plugin Marketplace (8 Plugins · 7 Skills)</h2>
-  <p>Install our pure-HTTP MCP connectors alongside zero-API-key local-first compliance &amp; MCP-testing CLI skills (<code>pci643</code>, <code>dora-roi-xbrl</code>, <code>matdecl-xml</code>, <code>carf-xml</code>, <code>soc2-evidence</code>, <code>mcp-http-probe</code>):</p>
-  <pre>claude plugin marketplace add everlasting-data-labs/apify-mcp-servers
-claude plugin install everlasting-data-suite@everlasting-data-labs
-claude plugin install everlasting-compliance-suite@everlasting-data-labs
-claude plugin install mcp-http-probe@everlasting-data-labs</pre>
-
-  <h2>Quickstart (Claude Code / Cursor / VS Code / n8n)</h2>
-  <pre>claude mcp add --transport http everlasting-data-suite \
-  "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp" \
-  --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"</pre>
+  <details>
+    <summary>Programmatic Bearer-Token &amp; Direct Standby /mcp Fallback (Headless CI &amp; x402/MPP Agents)</summary>
+    <p style="color:#94a3b8;font-size:.92rem;">Need headless API-token access without interactive OAuth? Grab a free token (<code>$5/mo</code> credits) at <a href="https://console.apify.com/settings/integrations">Apify Console</a> or acquire prepaid x402/MPP USDC tokens at <a href="https://agi.apify.com">agi.apify.com</a> and send <code>Authorization: Bearer YOUR_APIFY_API_TOKEN</code> to any direct Standby endpoint:</p>
+    <pre><code>https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp
+https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp
+https://everlasting-card--domain-techstack-rdap-mcp.apify.actor/mcp
+https://everlasting-card--pdf-to-markdown-tables-mcp.apify.actor/mcp
+https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp</code></pre>
+  </details>
 
   <footer>
-    Everlasting Data Labs · MIT Docs &amp; Manifests: <a href="https://github.com/everlasting-data-labs/apify-mcp-servers">github.com/everlasting-data-labs/apify-mcp-servers</a> · Dify Marketplace (v0.2.0): <a href="https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite">everlasting_data_mcp_suite</a> · n8n Template: <a href="https://n8n.io/workflows/26864">n8n.io/workflows/26864</a> · Glama Suite Connector: <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite">io.github.everlasting-data-labs/apify-intelligence-suite</a>
+    Everlasting Data Labs · MIT Docs &amp; Manifests: <a href="https://github.com/everlasting-data-labs/apify-mcp-servers">github.com/everlasting-data-labs/apify-mcp-servers</a> · Official MCP Registry (v1.2.0): <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=everlasting-data-labs&amp;version=latest">6/6 Active</a> · Dify Marketplace: <a href="https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite">everlasting_data_mcp_suite</a> · Glama Suite Connector: <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/apify-intelligence-suite">io.github.everlasting-data-labs/apify-intelligence-suite</a>
   </footer>
 </main>
 </body>

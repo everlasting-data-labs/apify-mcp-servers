@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "name": "io.github.everlasting-data-labs/ats-hiring-intent-mcp",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "title": "ATS Jobs & Hiring Intent MCP (6 Pure-HTTP Engines)",
   "description": "Live job postings and B2B hiring-intent signals across Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee.",
   "websiteUrl": "https://everlasting-data-labs.github.io/apify-mcp-servers/ats-hiring-intent-mcp/",
@@ -10,6 +10,16 @@
     "source": "github"
   },
   "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp",
+      "supportedProtocolVersions": [
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05"
+      ]
+    },
     {
       "type": "streamable-http",
       "url": "https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp",
@@ -23,6 +33,11 @@
   ],
   "_meta": {
     "com.pulsemcp/remotes": [
+      {
+        "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp",
+        "authentication": "oauth",
+        "cost": "free_tier"
+      },
       {
         "url": "https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp",
         "authentication": "api_key",

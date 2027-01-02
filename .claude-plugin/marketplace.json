@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "everlasting-data-labs",
-  "version": "1.2.0",
-  "description": "Native Claude Code plugin marketplace bundling 5 zero-browser Streamable HTTP Apify MCP intelligence servers (16 tools) plus local-first compliance & MCP-testing CLI skills (pci643, dora-roi-xbrl, matdecl-xml, carf-xml, soc2-evidence, mcp-http-probe).",
+  "version": "1.3.0",
+  "description": "Native Claude Code plugin marketplace bundling 5 zero-token OAuth 2.1 Streamable HTTP Apify MCP intelligence servers (18 tools, $5/mo free credits — no API key copy-paste) plus zero-key local-first compliance & MCP-testing CLI skills (pci643, dora-roi-xbrl, matdecl-xml, carf-xml, soc2-evidence, mcp-http-probe).",
   "owner": {
     "name": "Everlasting Data Labs",
     "url": "https://github.com/everlasting-data-labs"
@@ -10,8 +10,8 @@
   "plugins": [
     {
       "name": "everlasting-data-suite",
-      "version": "1.2.0",
-      "description": "All 5 live pure-HTTP Apify MCP servers (16 tools) plus Claude Code multi-tool workflow skills: App Store/Google Play reviews, Website Contacts & JSON-LD, 252-tech Domain RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.",
+      "version": "1.3.0",
+      "description": "All 5 live pure-HTTP Apify MCP servers (18 tools, zero-token OAuth 2.1 login with $5/mo free credits) plus Claude Code multi-tool workflow skills: App Store/Google Play reviews, Website Contacts & JSON-LD, 252-tech Domain RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.",
       "author": {
         "name": "Everlasting Data Labs",
         "url": "https://github.com/everlasting-data-labs"
@@ -22,6 +22,7 @@
       "category": "data-extraction",
       "keywords": [
         "mcp",
+        "oauth",
         "apify",
         "web-scraping",
         "app-store",
@@ -87,8 +88,8 @@
     },
     {
       "name": "appstore-reviews-mcp",
-      "version": "1.2.0",
-      "description": "Dual Apple App Store & pure-HTTP Google Play Store reviews, 5-star histograms, multi-country sweep, and version-regression pain-point alerts.",
+      "version": "1.3.0",
+      "description": "Zero-token OAuth 2.1 MCP server for dual Apple App Store & pure-HTTP Google Play Store reviews, 5-star histograms, multi-country sweep, and version-regression pain-point alerts.",
       "author": {
         "name": "Everlasting Data Labs",
         "url": "https://github.com/everlasting-data-labs"
@@ -103,14 +104,15 @@
         "reviews",
         "aso",
         "mcp",
+        "oauth",
         "apify"
       ],
       "source": "./plugins/appstore-reviews-mcp"
     },
     {
       "name": "website-contact-schema-jsonld-mcp",
-      "version": "1.2.0",
-      "description": "Depth-1 priority /contact, /about, /imprint crawl, Cloudflare data-cfemail XOR decoder, anti-junk email classifier, /llms.txt, and Schema.org JSON-LD extraction.",
+      "version": "1.3.0",
+      "description": "Zero-token OAuth 2.1 MCP server for depth-1 /contact, /about, /imprint crawl, Cloudflare data-cfemail XOR decoder, anti-junk email classifier, /llms.txt, and Schema.org JSON-LD.",
       "author": {
         "name": "Everlasting Data Labs",
         "url": "https://github.com/everlasting-data-labs"
@@ -126,14 +128,15 @@
         "schema-org",
         "llms-txt",
         "mcp",
+        "oauth",
         "apify"
       ],
       "source": "./plugins/website-contact-schema-jsonld-mcp"
     },
     {
       "name": "domain-techstack-rdap-mcp",
-      "version": "1.2.0",
-      "description": "252 web tech-stack fingerprints, RFC 9309 AI-crawler checks (GPTBot/ClaudeBot/PerplexityBot + /llms.txt), A-F Email & HTTP Security grades, IANA RDAP, and TLS audits.",
+      "version": "1.3.0",
+      "description": "Zero-token OAuth 2.1 MCP server for 252 web tech-stack fingerprints, RFC 9309 AI-crawler checks (GPTBot/ClaudeBot/PerplexityBot + /llms.txt), A-F Email & HTTP Security grades, IANA RDAP, and TLS audits.",
       "author": {
         "name": "Everlasting Data Labs",
         "url": "https://github.com/everlasting-data-labs"
@@ -150,14 +153,15 @@
         "ssl",
         "osint",
         "mcp",
+        "oauth",
         "apify"
       ],
       "source": "./plugins/domain-techstack-rdap-mcp"
     },
     {
       "name": "pdf-to-markdown-tables-mcp",
-      "version": "1.2.0",
-      "description": "Convert public PDF URLs with 2-column academic/financial layout de-interleaving, citations/DOIs/key-value extraction, JSON/CSV tables, and token-aware semantic ragChunks[].",
+      "version": "1.3.0",
+      "description": "Zero-token OAuth 2.1 MCP server converting public PDF URLs with 2-column academic/financial de-interleaving, citations/DOIs/key-value extraction, JSON/CSV tables, and semantic ragChunks[].",
       "author": {
         "name": "Everlasting Data Labs",
         "url": "https://github.com/everlasting-data-labs"
@@ -173,14 +177,15 @@
         "rag",
         "document-extraction",
         "mcp",
+        "oauth",
         "apify"
       ],
       "source": "./plugins/pdf-to-markdown-tables-mcp"
     },
     {
       "name": "ats-hiring-intent-mcp",
-      "version": "1.2.0",
-      "description": "Live ATS jobs and hiring-velocity signals across 6 pure-HTTP engines (Greenhouse, Ashby, Lever, SmartRecruiters, Workable v3, Recruitee) with AI/Enterprise/Security flags & median salary.",
+      "version": "1.3.0",
+      "description": "Zero-token OAuth 2.1 MCP server for live ATS jobs and hiring-velocity signals across 6 pure-HTTP engines (Greenhouse, Ashby, Lever, SmartRecruiters, Workable v3, Recruitee) with AI/Enterprise/Security flags & median salary.",
       "author": {
         "name": "Everlasting Data Labs",
         "url": "https://github.com/everlasting-data-labs"
@@ -199,6 +204,7 @@
         "recruitee",
         "jobs",
         "mcp",
+        "oauth",
         "apify"
       ],
       "source": "./plugins/ats-hiring-intent-mcp"

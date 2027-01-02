@@ -2,10 +2,7 @@
   "mcpServers": {
     "website-contact-schema-jsonld-mcp": {
       "type": "http",
-      "url": "https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.apify_api_token}"
-      }
+      "url": "https://mcp.apify.com/?tools=everlasting_card/website-contact-schema-jsonld-mcp"
     }
   }
 }

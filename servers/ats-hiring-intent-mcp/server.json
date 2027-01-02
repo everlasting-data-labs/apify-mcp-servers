@@ -3,16 +3,20 @@
   "name": "io.github.everlasting-data-labs/ats-hiring-intent-mcp",
   "title": "ATS Jobs & Hiring Intent MCP (6 Pure-HTTP Engines)",
   "description": "6 ATS engines (Greenhouse, Ashby, Lever, SmartRecruiters, Workable, Recruitee), intent & salaries.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://apify.com/everlasting_card/ats-hiring-intent-mcp",
   "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp"
+    },
     {
       "type": "streamable-http",
       "url": "https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Apify API token sent as a Bearer token (console.apify.com > Settings > API & Integrations). Agents without an account can buy prepaid x402/MPP/Skyfire tokens at https://agi.apify.com.",
+          "description": "Optional fallback Bearer token for headless/CI or x402/MPP agents (https://agi.apify.com). Interactive IDE/desktop clients use remotes[0] zero-token OAuth 2.1 ($5/mo free credits, no credit card).",
           "isRequired": true,
           "isSecret": true,
           "value": "Bearer {apify_token}",

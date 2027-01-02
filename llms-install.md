@@ -1,16 +1,14 @@
-# Cline 1-Click Install Guide (`llms-install.md`)
+# 1-Click Zero-Token MCP Install Guide (`llms-install.md`)
 
-This guide lets Cline (or any autonomous coding agent) configure the **Everlasting Data Labs Live Pure-HTTP MCP Suite** over **Streamable HTTP** with zero local builds, zero Node/Python dependency installs, and zero headless browsers.
+This guide lets Cline, Cursor, VS Code Copilot, Claude Code, Claude Desktop, or any MCP-compatible coding agent connect to the **Everlasting Data Labs Live Pure-HTTP MCP Suite** over **Streamable HTTP** with zero local builds, zero Node/Python installs, and **zero manual API-token copy-paste** via **RFC 7591 OAuth 2.1**.
 
-## Prerequisites
+## Recommended: Zero-Token OAuth 2.1 (No API Key Needed)
 
-Ask the user for their **Apify API Token** (`APIFY_API_TOKEN`):
-- Developers can copy a free token (`$5/mo` included credits) from `https://console.apify.com/settings/integrations`.
-- Autonomous agents can buy prepaid x402/MPP tokens with USDC at `https://agi.apify.com`.
+Apify's hosted MCP gateway (`https://mcp.apify.com`) implements full RFC 7591 OAuth 2.1 Dynamic Client Registration + PKCE (`S256`). When an MCP client connects without an `Authorization` header, the browser opens Apify sign-in (Google, GitHub, or email) and automatically unlocks Apify's **`$5/mo` free developer credits (no credit card required, ~1,500–5,000+ calls/mo)**.
 
-## Step 1: Add to Cline's MCP Settings (`cline_mcp_settings.json`)
+### Step 1: Add the Unified 5-Server Endpoint (18 Read-Only Tools)
 
-Add the unified 5-server remote Streamable HTTP MCP endpoint (16 tools covering dual Apple App Store & Google Play reviews, depth-1 Website Contacts & Schema.org JSON-LD, 252-tech Domain RDAP/DNS/SSL/AI-crawler readiness, 2-column PDF-to-Markdown/Tables/RAG chunks, and 6-engine ATS hiring intent) to `cline_mcp_settings.json`:
+Add this zero-token Streamable HTTP entry to `cline_mcp_settings.json` (or `.cursor/mcp.json` / `.vscode/mcp.json` / Claude Desktop Connectors):
 
 ```json
 {
@@ -18,9 +16,6 @@ Add the unified 5-server remote Streamable HTTP MCP endpoint (16 tools covering 
     "everlasting-data-suite": {
       "url": "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp",
       "type": "streamableHttp",
-      "headers": {
-        "Authorization": "Bearer <USER_APIFY_API_TOKEN>"
-      },
       "disabled": false,
       "autoApprove": []
     }
@@ -28,16 +23,35 @@ Add the unified 5-server remote Streamable HTTP MCP endpoint (16 tools covering 
 }
 ```
 
-### Optional: Add Individual Standby `/mcp` Endpoints Directly
+### Optional: Connect a Single Server (Smaller Tool Context, Still Zero-Token OAuth 2.1)
 
-If the user only wants a specific server for minimal tool context size, use any of these direct Streamable HTTP URLs with the same `"type": "streamableHttp"` and `Authorization: Bearer <USER_APIFY_API_TOKEN>` header:
+Replace `url` above with any single server URL:
+
+- `https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp`
+- `https://mcp.apify.com/?tools=everlasting_card/website-contact-schema-jsonld-mcp`
+- `https://mcp.apify.com/?tools=everlasting_card/domain-techstack-rdap-mcp`
+- `https://mcp.apify.com/?tools=everlasting_card/pdf-to-markdown-tables-mcp`
+- `https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp`
+
+Or install directly via Claude Code CLI (zero flags/headers):
+
+```bash
+claude mcp add --transport http everlasting-data-suite \
+  "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp"
+```
+
+## Step 2: Verify Connection
+
+Complete the one-time browser OAuth sign-in if prompted, confirm the client discovers the read-only tools (`tools/list`), and run a quick smoke call such as `analyze_domain_stack` on `stripe.com` or `list_curated_companies` on `ats-hiring-intent-mcp`.
+
+---
+
+## Fallback: Headless / CI / Autonomous Bearer Token Mode
+
+If running in a headless environment without browser OAuth (CI pipelines, backend agents, or x402/MPP USDC agents using prepaid tokens from `https://agi.apify.com`), pass `Authorization: Bearer <USER_APIFY_API_TOKEN>` (free token at `https://console.apify.com/settings/integrations`) to either the `mcp.apify.com` URL above or any direct Standby `/mcp` endpoint:
 
 - `https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp`
 - `https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp`
 - `https://everlasting-card--domain-techstack-rdap-mcp.apify.actor/mcp`
 - `https://everlasting-card--pdf-to-markdown-tables-mcp.apify.actor/mcp`
 - `https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp`
-
-## Step 2: Verify Connection
-
-Confirm Cline discovers the server tools (`tools/list`), or run a quick read-only test call such as `analyze_domain_stack` on `stripe.com` or `list_curated_companies` on `ats-hiring-intent-mcp`.

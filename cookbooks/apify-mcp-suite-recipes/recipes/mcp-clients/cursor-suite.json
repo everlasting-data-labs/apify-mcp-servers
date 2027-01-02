@@ -1,28 +1,22 @@
 {
   "mcpServers": {
+    "everlasting-data-suite": {
+      "url": "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp"
+    },
     "appstore-reviews-mcp": {
-      "url": "https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
-      }
+      "url": "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp"
     },
-    "website-contact-schema-jsonld": {
-      "url": "https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
-      }
+    "website-contact-schema-jsonld-mcp": {
+      "url": "https://mcp.apify.com/?tools=everlasting_card/website-contact-schema-jsonld-mcp"
     },
-    "domain-techstack-rdap": {
-      "url": "https://everlasting-card--domain-techstack-rdap-mcp.apify.actor/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
-      }
+    "domain-techstack-rdap-mcp": {
+      "url": "https://mcp.apify.com/?tools=everlasting_card/domain-techstack-rdap-mcp"
     },
-    "pdf-to-markdown-tables": {
-      "url": "https://everlasting-card--pdf-to-markdown-tables-mcp.apify.actor/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
-      }
+    "pdf-to-markdown-tables-mcp": {
+      "url": "https://mcp.apify.com/?tools=everlasting_card/pdf-to-markdown-tables-mcp"
+    },
+    "ats-hiring-intent-mcp": {
+      "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp"
     }
   }
 }

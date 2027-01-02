@@ -1,43 +1,11 @@
 {
   "mcpServers": {
-    "appstore-reviews-mcp": {
+    "everlasting-data-suite": {
       "command": "npx",
       "args": [
         "-y",
         "mcp-remote",
-        "https://everlasting-card--appstore-reviews-mcp.apify.actor/mcp",
-        "--header",
-        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
-      ]
-    },
-    "website-contact-schema-jsonld": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://everlasting-card--website-contact-schema-jsonld-mcp.apify.actor/mcp",
-        "--header",
-        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
-      ]
-    },
-    "domain-techstack-rdap": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://everlasting-card--domain-techstack-rdap-mcp.apify.actor/mcp",
-        "--header",
-        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
-      ]
-    },
-    "pdf-to-markdown-tables": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://everlasting-card--pdf-to-markdown-tables-mcp.apify.actor/mcp",
-        "--header",
-        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+        "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp"
       ]
     }
   }

@@ -1,15 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "name": "io.github.everlasting-data-labs/pdf-to-markdown-tables-mcp",
-  "version": "1.1.0",
+  "version": "1.2.2",
   "title": "PDF to LLM Markdown, Tables & RAG Chunks MCP",
   "description": "2-column academic and invoice PDF de-interleaving, citations/DOIs, JSON/CSV tables, and semantic RAG chunks.",
-  "websiteUrl": "https://everlasting-data-labs.github.io/apify-mcp-servers/",
+  "websiteUrl": "https://everlasting-data-labs.github.io/apify-mcp-servers/pdf-to-markdown-tables-mcp/",
   "repository": {
     "url": "https://github.com/everlasting-data-labs/apify-mcp-servers",
     "source": "github"
   },
   "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=everlasting_card/pdf-to-markdown-tables-mcp",
+      "supportedProtocolVersions": [
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26",
+        "2024-11-05"
+      ]
+    },
     {
       "type": "streamable-http",
       "url": "https://everlasting-card--pdf-to-markdown-tables-mcp.apify.actor/mcp",
@@ -23,6 +33,11 @@
   ],
   "_meta": {
     "com.pulsemcp/remotes": [
+      {
+        "url": "https://mcp.apify.com/?tools=everlasting_card/pdf-to-markdown-tables-mcp",
+        "authentication": "oauth",
+        "cost": "free_tier"
+      },
       {
         "url": "https://everlasting-card--pdf-to-markdown-tables-mcp.apify.actor/mcp",
         "authentication": "api_key",

@@ -2,29 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.everlasting-data-labs/apify-intelligence-suite",
   "title": "Everlasting Data Labs MCP Suite (5 Live Apify Servers)",
-  "description": "5 pure-HTTP MCP servers: Apple/Play reviews, Contacts/JSON-LD, 252-tech RDAP, 2-col PDF & 6-ATS.",
-  "version": "1.1.0",
+  "description": "5 pure-HTTP MCP servers (OAuth 2.1): App/Play reviews, Contacts, 252-tech RDAP, 2-col PDF & 6-ATS.",
+  "version": "1.2.0",
   "websiteUrl": "https://apify.com/everlasting_card",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Apify API token sent as a Bearer token (console.apify.com > Settings > API & Integrations). Agents without an account can buy prepaid x402/MPP/Skyfire tokens at https://agi.apify.com.",
-          "isRequired": true,
-          "isSecret": true,
-          "value": "Bearer {apify_token}",
-          "variables": {
-            "apify_token": {
-              "description": "Your Apify API token",
-              "isRequired": true,
-              "isSecret": true
-            }
-          }
-        }
-      ]
+      "url": "https://mcp.apify.com/?tools=everlasting_card/appstore-reviews-mcp,everlasting_card/website-contact-schema-jsonld-mcp,everlasting_card/domain-techstack-rdap-mcp,everlasting_card/pdf-to-markdown-tables-mcp,everlasting_card/ats-hiring-intent-mcp"
     }
   ],
   "repository": {

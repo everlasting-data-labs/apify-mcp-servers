@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ATS Jobs &amp; Hiring Intent MCP (6 Pure-HTTP Engines) — Everlasting Data Labs</title>
-  <meta name="description" content="Query live Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee job boards and extract B2B buying-intent signals over pure HTTP or Streamable HTTP MCP.">
+  <meta name="description" content="Query live Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee job boards and extract B2B buying-intent signals over zero-token OAuth 2.1 Streamable HTTP MCP.">
   <style>
     :root { --bg: #0b1120; --card: #111a2e; --border: #1e293b; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent2: #34d399; }
     * { box-sizing: border-box; }
@@ -12,15 +12,29 @@
     main { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .badge-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
-    .btn { display: inline-block; padding: 0.6rem 1.1rem; border-radius: 8px; font-weight: 600; background: var(--accent); color: #0b1120; margin-right: 0.5rem; margin-bottom: 0.5rem; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.25rem; align-items: center; }
+    .btn { display: inline-block; padding: 0.6rem 1.05rem; border-radius: 8px; font-weight: 600; background: var(--accent); color: #0b1120; text-decoration: none; }
+    .btn.cursor { background: #f8fafc; color: #0f172a; }
+    .btn.vscode { background: #007acc; color: #ffffff; }
     .btn.secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .btn:hover { opacity: .92; text-decoration: none; }
+    .callout { background: #0f2537; border: 1px solid #0284c7; border-left: 4px solid var(--accent2); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+    .callout strong { color: var(--accent2); }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.25rem 0; }
-    pre { background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; overflow-x: auto; font-size: 0.9rem; }
-    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.95rem; }
-    th, td { border-bottom: 1px solid var(--border); padding: 0.55rem 0.6rem; text-align: left; }
+    h1 { margin: 0.35rem 0 0.75rem; font-size: 1.85rem; }
+    h2 { margin-top: 0; font-size: 1.2rem; color: var(--accent); }
+    h3 { margin: 1.1rem 0 0.45rem; font-size: 1rem; color: #f8fafc; }
+    pre { background: #020617; border: 1px solid var(--border); border-radius: 8px; padding: 1rem; overflow-x: auto; font-size: 0.86rem; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent2); }
+    pre code { color: #e2e8f0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.93rem; }
+    th, td { border-bottom: 1px solid var(--border); padding: 0.55rem 0.6rem; text-align: left; vertical-align: top; }
     th { color: var(--muted); font-weight: 600; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.4rem; }
+    details { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+    summary { cursor: pointer; font-weight: 600; color: #f8fafc; }
+    footer { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.86rem; }
   </style>
 </head>
 <body>
@@ -29,27 +43,26 @@
     <h1>ATS Jobs &amp; Hiring Intent MCP (6 Pure-HTTP Engines)</h1>
     <p>Extract normalized live career-board openings and account-level B2B buying-intent signals from <strong>Greenhouse, Ashby, Lever, SmartRecruiters, Workable, and Recruitee</strong> over pure HTTP JSON—no headless browsers, no residential proxies, sub-5-second runs, and 4 read-only annotated MCP tools.</p>
 
+    <div class="callout">
+      <strong>Zero-Token OAuth 2.1 Install ($5/mo Free Credits, No Credit Card):</strong> Click Cursor or VS Code below (or paste the OAuth URL into Claude Desktop, Claude Code, Windsurf, or ChatGPT) — no manual <code>APIFY_TOKEN</code> copy-paste needed! Transparent Pay-Per-Event pricing: <code>$1.00 / 1K</code> normalized jobs (Gold+ <code>$0.60 / 1K</code>), <code>$0.005</code> (Gold+ <code>$0.003</code>) per company hiring-signal report, and <code>$0.003</code> (Gold+ <code>$0.0018</code>) per Standby MCP/REST call.
+      <div class="badge-row" style="margin-bottom:.35rem;">
+        <a class="btn cursor" href="cursor://anysphere.cursor-deeplink/mcp/install?name=ats-hiring-intent-mcp&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvYXRzLWhpcmluZy1pbnRlbnQtbWNwIn0%3D">1-Click Install in Cursor</a>
+        <a class="btn vscode" href="vscode:mcp/install?%7B%22name%22%3A%22ats-hiring-intent-mcp%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fats-hiring-intent-mcp%22%7D">1-Click Install in VS Code</a>
+        <a class="btn secondary" href="https://cursor.com/install-mcp?name=ats-hiring-intent-mcp&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20vP3Rvb2xzPWV2ZXJsYXN0aW5nX2NhcmQvYXRzLWhpcmluZy1pbnRlbnQtbWNwIn0%3D">Cursor Web Redirect</a>
+        <a class="btn secondary" href="https://insiders.vscode.dev/redirect/mcp/install?name=ats-hiring-intent-mcp&amp;config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Deverlasting_card%2Fats-hiring-intent-mcp%22%7D">VS Code Web Redirect</a>
+      </div>
+      <div>Primary Zero-Token OAuth 2.1 URL: <code>https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp</code></div>
+    </div>
+
     <div class="badge-row">
       <a class="btn" href="https://apify.com/everlasting_card/ats-hiring-intent-mcp">Open on Apify Store</a>
       <a class="btn secondary" href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/ats-hiring-signals">Python Cookbook &amp; Agent Recipes</a>
       <a class="btn secondary" href="../mcp/ats-hiring-intent-mcp/server-card.json">MCP Server Card (JSON)</a>
+      <a href="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/ats-hiring-intent-mcp">
+        <img src="https://glama.ai/mcp/connectors/io.github.everlasting-data-labs/ats-hiring-intent-mcp/badges/score.svg" alt="ATS Jobs &amp; Hiring Intent (6 Engines) Glama score">
+      </a>
     </div>
 
-    <div class="card">
-      <h2>Standby Streamable HTTP MCP Endpoint</h2>
-      <p>Endpoint: <code>https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp</code></p>
-      <p>Hosted Apify MCP Router: <code>https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp</code></p>
-      <pre><code>{
-  "mcpServers": {
-    "ats-hiring-intent": {
-      "url": "https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp",
-      "headers": {
-        "Authorization": "Bearer &lt;YOUR_APIFY_API_TOKEN&gt;"
-      }
-    }
-  }
-}</code></pre>
-    </div>
 
     <div class="card">
       <h2>4 Read-Only MCP Tools (<code>readOnlyHint: true</code>)</h2>
@@ -65,9 +78,112 @@
     </div>
 
     <div class="card">
-      <h2>Cookbook &amp; Workflow Recipes</h2>
-      <p>Clone or browse the MIT-licensed <a href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/ats-hiring-signals">ATS Hiring Signals Cookbook</a> for a zero-dependency Python SDK/CLI (CSV &amp; JSON export), Claude Desktop / Cursor / Windsurf configs, LangChain / LangGraph, CrewAI, OpenAI Agents SDK, Clay HTTP API enrichment columns, and an importable n8n hiring-surge alert workflow.</p>
+      <h2>Zero-Token OAuth 2.1 Client Configs (Recommended)</h2>
+
+      <h3>1. Claude Code CLI (Zero-Token 1-Liner)</h3>
+      <pre><code>claude mcp add --transport http ats-hiring-intent-mcp &quot;https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp&quot;</code></pre>
+
+      <h3>2. Cursor (<code>.cursor/mcp.json</code> — Zero Headers)</h3>
+      <pre><code>{
+  "mcpServers": {
+    "ats-hiring-intent-mcp": {
+      "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp"
+    }
+  }
+}</code></pre>
+
+      <h3>3. VS Code Copilot (<code>.vscode/mcp.json</code> — Zero Token Prompt)</h3>
+      <pre><code>{
+  "servers": {
+    "ats-hiring-intent-mcp": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp"
+    }
+  }
+}</code></pre>
+
+      <h3>4. Claude Desktop, ChatGPT &amp; Windsurf</h3>
+      <p>Paste <code>https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp</code> into <strong>Settings &rarr; Connectors</strong> (Claude Desktop / ChatGPT) or set <code>"serverUrl"</code> in Windsurf <code>mcp_config.json</code>. Browser OAuth 2.1 completes sign-in automatically.</p>
     </div>
+
+    <div class="card">
+      <h2>Copy-Paste Agent &amp; Workflow Framework Quickstarts</h2>
+
+      <h3>1. OpenAI Agents SDK (<code>MCPServerStreamableHttp</code>)</h3>
+      <pre><code>import asyncio, os
+from agents import Agent, Runner
+from agents.mcp import MCPServerStreamableHttp
+
+async def main():
+    async with MCPServerStreamableHttp(
+        name="ats-hiring-intent-mcp",
+        params={
+            "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp",
+            "headers": {"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+            "timeout": 30,
+        },
+    ) as server:
+        agent = Agent(name="Intelligence Analyst", model="gpt-4.1-mini", mcp_servers=[server])
+        res = await Runner.run(agent, "Compare live hiring velocity, AI/Enterprise/Security intent flags, and median USD salaries for greenhouse:vercel and ashby:linear.")
+        print(res.final_output)
+
+asyncio.run(main())</code></pre>
+
+      <h3>2. LangChain / LangGraph (<code>langchain-mcp-adapters</code>)</h3>
+      <pre><code>import asyncio, os
+from langchain_mcp_adapters.client import MultiServerMCPClient
+
+async def main():
+    client = MultiServerMCPClient({
+        "ats_hiring_intent_mcp": {
+            "transport": "streamable_http",
+            "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp",
+            "headers": {"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+        }
+    })
+    tools = await client.get_tools()
+    print([t.name for t in tools])
+
+asyncio.run(main())</code></pre>
+
+      <h3>3. CrewAI (<code>MCPServerAdapter</code>)</h3>
+      <pre><code>import os
+from crewai import Agent
+from crewai_tools import MCPServerAdapter
+
+server_params = {
+    "url": "https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp",
+    "transport": "streamable-http",
+    "headers": {"Authorization": f"Bearer {os.environ['APIFY_TOKEN']}"},
+}
+with MCPServerAdapter(server_params) as mcp_tools:
+    analyst = Agent(role="Research Analyst", goal="Run MCP tools", backstory="Pure-HTTP specialist", tools=mcp_tools)</code></pre>
+
+      <h3>4. n8n &amp; Make HTTP MCP Node</h3>
+      <p>Set Endpoint to <code>https://mcp.apify.com/?tools=everlasting_card/ats-hiring-intent-mcp</code>, Transport to <code>HTTP Streamable</code>, and Header Auth to <code>Authorization: Bearer YOUR_APIFY_API_TOKEN</code> (free <code>$5/mo</code> credits at <a href="https://console.apify.com/settings/integrations">Apify Console</a>).</p>
+    </div>
+
+    <details>
+      <summary>Programmatic Fallback: Direct Standby REST/MCP &amp; Bearer Token (Headless CI / x402)</summary>
+      <p>Direct Standby MCP endpoint: <code>https://everlasting-card--ats-hiring-intent-mcp.apify.actor/mcp</code> (accepts <code>Authorization: Bearer YOUR_APIFY_API_TOKEN</code> or prepaid x402/MPP tokens from <a href="https://agi.apify.com">agi.apify.com</a>).</p>
+      <h3>Python Standby REST Example (Stdlib Only)</h3>
+      <pre><code>import json, os, urllib.parse, urllib.request
+
+token = os.environ[&quot;APIFY_TOKEN&quot;]
+qs = urllib.parse.urlencode({&quot;companies&quot;: &quot;greenhouse:vercel,ashby:linear,smartrecruiters:Wise&quot;})
+req = urllib.request.Request(
+    f&quot;https://everlasting-card--ats-hiring-intent-mcp.apify.actor/api/signals?{qs}&quot;,
+    headers={&quot;Authorization&quot;: f&quot;Bearer {token}&quot;},
+)
+with urllib.request.urlopen(req, timeout=60) as resp:
+    data = json.loads(resp.read().decode(&quot;utf-8&quot;))
+for sig in data[&quot;signals&quot;]:
+    print(sig[&quot;companyName&quot;], sig[&quot;ats&quot;], f&quot;velocity={sig[&#x27;hiringVelocityScore&#x27;]}&quot;, sig[&quot;buyingIntentSummary&quot;])</code></pre>
+    </details>
+
+    <footer>
+      Everlasting Data Labs · <a href="../">Portal Home</a> · <a href="https://apify.com/everlasting_card/ats-hiring-intent-mcp">Apify Store</a> · <a href="https://github.com/everlasting-data-labs/apify-mcp-servers/tree/main/cookbooks/ats-hiring-signals">Python Cookbook &amp; Agent Recipes</a>
+    </footer>
   </main>
 </body>
 </html>
