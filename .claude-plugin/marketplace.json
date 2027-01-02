@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "everlasting-data-labs",
-  "version": "1.1.0",
-  "description": "Five zero-browser, pure-HTTP Streamable HTTP MCP intelligence servers hosted on Apify Standby (usage-billed Pay-Per-Event; $5/mo free credits included).",
+  "version": "1.2.0",
+  "description": "Native Claude Code plugin marketplace bundling 5 zero-browser Streamable HTTP Apify MCP intelligence servers (16 tools) plus local-first compliance & MCP-testing CLI skills (pci643, dora-roi-xbrl, matdecl-xml, carf-xml, soc2-evidence, mcp-http-probe).",
   "owner": {
     "name": "Everlasting Data Labs",
     "url": "https://github.com/everlasting-data-labs"
@@ -10,8 +10,8 @@
   "plugins": [
     {
       "name": "everlasting-data-suite",
-      "version": "1.1.0",
-      "description": "All 5 live pure-HTTP Apify MCP servers (16 tools): App Store/Google Play reviews, Website Contacts & JSON-LD, 252-tech Domain RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.",
+      "version": "1.2.0",
+      "description": "All 5 live pure-HTTP Apify MCP servers (16 tools) plus Claude Code multi-tool workflow skills: App Store/Google Play reviews, Website Contacts & JSON-LD, 252-tech Domain RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.",
       "author": {
         "name": "Everlasting Data Labs",
         "url": "https://github.com/everlasting-data-labs"
@@ -29,13 +29,65 @@
         "rdap",
         "pdf",
         "ats",
-        "hiring-signals"
+        "hiring-signals",
+        "claude-code-skills"
       ],
       "source": "./"
     },
     {
+      "name": "everlasting-compliance-suite",
+      "version": "1.0.0",
+      "description": "Zero-API-key, local-first regulatory compliance skills for Claude Code wrapping 5 deterministic Python CLIs: PCI-DSS v4.0.1 Req 6.4.3/11.6.1 (pci643), EU DORA RoI EBA DPM 4.0 xBRL-CSV (dora-roi-xbrl), IPC-1752A/IEC 62474 & 2027 RoHS Cliff (matdecl-xml), OECD CARF v2.0/EU DAC8/DAC7 XML (carf-xml), and SOC 2/ISO 27001 SDLC evidence (soc2-evidence).",
+      "author": {
+        "name": "Everlasting Data Labs",
+        "url": "https://github.com/everlasting-data-labs"
+      },
+      "homepage": "https://everlasting-data-labs.github.io/apify-mcp-servers/",
+      "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+      "license": "MIT",
+      "category": "security",
+      "keywords": [
+        "compliance",
+        "security",
+        "pci-dss",
+        "dora",
+        "xbrl",
+        "rohs",
+        "ipc-1752a",
+        "carf",
+        "dac8",
+        "soc2",
+        "iso27001",
+        "sarif",
+        "local-first"
+      ],
+      "source": "./plugins/everlasting-compliance-suite"
+    },
+    {
+      "name": "mcp-http-probe",
+      "version": "1.0.0",
+      "description": "Zero-API-key Claude Code skill for probing remote MCP Streamable HTTP (/mcp) endpoints, linting Draft 2020-12 tool JSON Schemas, measuring initialize/tools-list latency, emitting SARIF 2.1.0, and exporting mcp.json.",
+      "author": {
+        "name": "Everlasting Data Labs",
+        "url": "https://github.com/everlasting-data-labs"
+      },
+      "homepage": "https://github.com/everlasting-data-labs/mcp-http-probe",
+      "repository": "https://github.com/everlasting-data-labs/mcp-http-probe",
+      "license": "MIT",
+      "category": "testing",
+      "keywords": [
+        "mcp",
+        "streamable-http",
+        "json-schema",
+        "sarif",
+        "testing",
+        "linter"
+      ],
+      "source": "./plugins/mcp-http-probe"
+    },
+    {
       "name": "appstore-reviews-mcp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Dual Apple App Store & pure-HTTP Google Play Store reviews, 5-star histograms, multi-country sweep, and version-regression pain-point alerts.",
       "author": {
         "name": "Everlasting Data Labs",
@@ -57,7 +109,7 @@
     },
     {
       "name": "website-contact-schema-jsonld-mcp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Depth-1 priority /contact, /about, /imprint crawl, Cloudflare data-cfemail XOR decoder, anti-junk email classifier, /llms.txt, and Schema.org JSON-LD extraction.",
       "author": {
         "name": "Everlasting Data Labs",
@@ -80,7 +132,7 @@
     },
     {
       "name": "domain-techstack-rdap-mcp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "252 web tech-stack fingerprints, RFC 9309 AI-crawler checks (GPTBot/ClaudeBot/PerplexityBot + /llms.txt), A-F Email & HTTP Security grades, IANA RDAP, and TLS audits.",
       "author": {
         "name": "Everlasting Data Labs",
@@ -104,7 +156,7 @@
     },
     {
       "name": "pdf-to-markdown-tables-mcp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Convert public PDF URLs with 2-column academic/financial layout de-interleaving, citations/DOIs/key-value extraction, JSON/CSV tables, and token-aware semantic ragChunks[].",
       "author": {
         "name": "Everlasting Data Labs",
@@ -127,7 +179,7 @@
     },
     {
       "name": "ats-hiring-intent-mcp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Live ATS jobs and hiring-velocity signals across 6 pure-HTTP engines (Greenhouse, Ashby, Lever, SmartRecruiters, Workable v3, Recruitee) with AI/Enterprise/Security flags & median salary.",
       "author": {
         "name": "Everlasting Data Labs",

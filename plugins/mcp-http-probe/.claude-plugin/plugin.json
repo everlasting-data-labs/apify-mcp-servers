@@ -1,0 +1,21 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "mcp-http-probe",
+  "version": "1.0.0",
+  "description": "Zero-API-key Claude Code skill for probing remote MCP Streamable HTTP (/mcp) endpoints, linting Draft 2020-12 tool JSON Schemas, measuring initialize/tools-list latency, emitting SARIF 2.1.0, and exporting mcp.json.",
+  "author": {
+    "name": "Everlasting Data Labs",
+    "url": "https://github.com/everlasting-data-labs"
+  },
+  "homepage": "https://github.com/everlasting-data-labs/mcp-http-probe",
+  "repository": "https://github.com/everlasting-data-labs/mcp-http-probe",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "streamable-http",
+    "json-schema",
+    "sarif",
+    "testing",
+    "linter"
+  ]
+}

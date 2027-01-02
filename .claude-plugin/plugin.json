@@ -1,7 +1,8 @@
 {
+  "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
   "name": "everlasting-data-suite",
-  "version": "1.1.0",
-  "description": "All 5 live pure-HTTP Apify MCP servers (16 tools): App Store/Google Play reviews, Website Contacts & JSON-LD, 252-tech Domain RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.",
+  "version": "1.2.0",
+  "description": "All 5 live pure-HTTP Apify MCP servers (16 tools) plus Claude Code multi-tool workflow skills: App Store/Google Play reviews, Website Contacts & JSON-LD, 252-tech Domain RDAP/SSL, PDF-to-Markdown/Tables, and 6-engine ATS hiring signals.",
   "author": {
     "name": "Everlasting Data Labs",
     "url": "https://github.com/everlasting-data-labs"
@@ -18,13 +19,14 @@
     "rdap",
     "pdf",
     "ats",
-    "hiring-signals"
+    "hiring-signals",
+    "claude-code-skills"
   ],
   "userConfig": {
     "apify_api_token": {
       "type": "string",
       "title": "Apify API Token",
-      "description": "Apify API token from https://console.apify.com/settings/integrations ($5/mo free credits included; prepaid x402/MPP tokens also available at https://agi.apify.com).",
+      "description": "Apify API token from https://console.apify.com/settings/integrations ($5/mo free credits included, no credit card required; prepaid x402/MPP tokens also available at https://agi.apify.com).",
       "required": true,
       "sensitive": true
     }

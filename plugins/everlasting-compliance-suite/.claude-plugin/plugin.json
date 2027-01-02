@@ -1,0 +1,28 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "everlasting-compliance-suite",
+  "version": "1.0.0",
+  "description": "Zero-API-key, local-first regulatory compliance skills for Claude Code wrapping 5 deterministic Python CLIs: PCI-DSS v4.0.1 Req 6.4.3/11.6.1 (pci643), EU DORA RoI EBA DPM 4.0 xBRL-CSV (dora-roi-xbrl), IPC-1752A/IEC 62474 & 2027 RoHS Cliff (matdecl-xml), OECD CARF v2.0/EU DAC8/DAC7 XML (carf-xml), and SOC 2/ISO 27001 SDLC evidence (soc2-evidence).",
+  "author": {
+    "name": "Everlasting Data Labs",
+    "url": "https://github.com/everlasting-data-labs"
+  },
+  "homepage": "https://everlasting-data-labs.github.io/apify-mcp-servers/",
+  "repository": "https://github.com/everlasting-data-labs/apify-mcp-servers",
+  "license": "MIT",
+  "keywords": [
+    "compliance",
+    "security",
+    "pci-dss",
+    "dora",
+    "xbrl",
+    "rohs",
+    "ipc-1752a",
+    "carf",
+    "dac8",
+    "soc2",
+    "iso27001",
+    "sarif",
+    "local-first"
+  ]
+}

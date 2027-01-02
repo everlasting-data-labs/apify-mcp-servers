@@ -58,16 +58,24 @@ Authorization: Bearer YOUR_APIFY_API_TOKEN
 
 ## Client Quickstart Configs
 
-### 0. Claude Code Plugin Marketplace (1-Command Install)
+### 0. Claude Code Plugin Marketplace (1-Command Install — 8 Plugins & 7 Agent Skills)
 
-Install the unified 5-server suite (or any individual server) directly from this repository's native Claude Code marketplace (`.claude-plugin/marketplace.json`):
+Install the unified 5-server Apify MCP suite, the **zero-API-key local-first Compliance CLI Skills** (`pci643`, `dora-roi-xbrl`, `matdecl-xml`, `carf-xml`, `soc2-evidence`), the **MCP Streamable HTTP Probe skill** (`mcp-http-probe`), or any individual server directly from this repository's native Claude Code marketplace (`.claude-plugin/marketplace.json`):
 
 ```bash
 claude plugin marketplace add everlasting-data-labs/apify-mcp-servers
+
+# Option A: Full 5-server Apify MCP Intelligence Suite + multi-tool workflow skill
 claude plugin install everlasting-data-suite@everlasting-data-labs
+
+# Option B: Zero-API-key local-first Regulatory Compliance CLI skills (PCI-DSS, DORA, RoHS, CARF/DAC8, SOC 2)
+claude plugin install everlasting-compliance-suite@everlasting-data-labs
+
+# Option C: Zero-API-key MCP Streamable HTTP endpoint probe & schema linter skill
+claude plugin install mcp-http-probe@everlasting-data-labs
 ```
 
-Individual single-server plugins are also available (`appstore-reviews-mcp`, `website-contact-schema-jsonld-mcp`, `domain-techstack-rdap-mcp`, `pdf-to-markdown-tables-mcp`, `ats-hiring-intent-mcp`).
+Individual single-server MCP plugins are also available (`appstore-reviews-mcp`, `website-contact-schema-jsonld-mcp`, `domain-techstack-rdap-mcp`, `pdf-to-markdown-tables-mcp`, `ats-hiring-intent-mcp`).
 
 ### 1. Claude Code CLI (1-Line Install)
 
@@ -298,6 +306,7 @@ curl -sS -X POST https://everlasting-card--domain-techstack-rdap-mcp.apify.actor
 - **Postman Public API Network (37 Live Requests + Saved Examples):** [Everlasting Data Labs Public Workspace](https://www.postman.com/everlasting-data-labs/everlasting-data-labs-mcp-pure-http-apis/overview)
 - **Apify Publisher Hub:** [apify.com/everlasting_card](https://apify.com/everlasting_card)
 - **Dify Plugin Marketplace (LIVE):** [marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite](https://marketplace.dify.ai/plugins/everlasting-data-labs/everlasting_data_mcp_suite) ([Plugin Source](https://github.com/everlasting-data-labs/everlasting-data-dify-plugin))
+- **mcpservers.org Directory (5/5 Verified Live):** [domain-techstack-rdap-mcp](https://mcpservers.org/servers/apify-com-everlastingcard-domain-techstack-rdap-mcp) · [appstore-reviews-mcp](https://mcpservers.org/servers/apify-com-everlastingcard-appstore-reviews-mcp) · [website-contact-schema-jsonld-mcp](https://mcpservers.org/servers/apify-com-everlastingcard-website-contact-schema-jsonld-mcp) · [pdf-to-markdown-tables-mcp](https://mcpservers.org/servers/apify-com-everlastingcard-pdf-to-markdown-tables-mcp) · [ats-hiring-intent-mcp](https://mcpservers.org/servers/apify-com-everlastingcard-ats-hiring-intent-mcp)
 - **TensorBlock MCP Index (LIVE):** [tensorblock.co/mcp/servers/github-everlasting-data-labs-apify-mcp-servers-5b14dbc1](https://tensorblock.co/mcp/servers/github-everlasting-data-labs-apify-mcp-servers-5b14dbc1)
 - **Manifest Source:** All 6 validated Official MCP Registry `v1.1.0` `server.json` files live under [`servers/`](./servers/) and are published via [GitHub Actions OIDC](./.github/workflows/publish-mcp.yml).
 

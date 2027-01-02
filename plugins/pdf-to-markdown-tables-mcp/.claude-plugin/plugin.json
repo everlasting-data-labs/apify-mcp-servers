@@ -1,6 +1,7 @@
 {
+  "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
   "name": "pdf-to-markdown-tables-mcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Convert public PDF URLs with 2-column academic/financial layout de-interleaving, citations/DOIs/key-value extraction, JSON/CSV tables, and token-aware semantic ragChunks[].",
   "author": {
     "name": "Everlasting Data Labs",
@@ -22,7 +23,7 @@
     "apify_api_token": {
       "type": "string",
       "title": "Apify API Token",
-      "description": "Apify API token from https://console.apify.com/settings/integrations ($5/mo free credits included; prepaid x402/MPP tokens also available at https://agi.apify.com).",
+      "description": "Apify API token from https://console.apify.com/settings/integrations ($5/mo free credits included, no credit card required; prepaid x402/MPP tokens also available at https://agi.apify.com).",
       "required": true,
       "sensitive": true
     }
