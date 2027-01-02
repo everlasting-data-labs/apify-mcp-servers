@@ -45,6 +45,15 @@ python3 -m apify_mcp_suite mcp-tools --service domain
 
 ---
 
+## 16 Live 1-Click Public Example Tasks on Apify Store
+
+- **`appstore-reviews-mcp`:** [1-Star Pain Points](https://apify.com/everlasting_card/appstore-reviews-mcp/examples/google-play-app-store-one-star-pain-points) · [1-Star Bug & Churn Monitor](https://apify.com/everlasting_card/appstore-reviews-mcp/examples/google-play-ios-1star-bug-churn-monitor) · [Competitor Feature Requests](https://apify.com/everlasting_card/appstore-reviews-mcp/examples/competitor-app-feature-request-extractor) · [Release Regression Tracker](https://apify.com/everlasting_card/appstore-reviews-mcp/examples/mobile-app-release-regression-tracker)
+- **`website-contact-schema-jsonld-mcp`:** [JSON-LD & Public Contacts](https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp/examples/extract-website-jsonld-schema-public-contacts) · [B2B Agency Lead Enricher](https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp/examples/b2b-agency-lead-contact-social-enricher) · [E-Commerce JSON-LD Auditor](https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp/examples/ecommerce-jsonld-product-price-auditor) · [SaaS Trust & `/llms.txt` Extractor](https://apify.com/everlasting_card/website-contact-schema-jsonld-mcp/examples/saas-website-trust-compliance-extractor)
+- **`domain-techstack-rdap-mcp`:** [Full Tech Stack & RDAP Audit](https://apify.com/everlasting_card/domain-techstack-rdap-mcp/examples/detect-domain-tech-stack-security-rdap) · [Shopify/Stripe/HubSpot Classifier](https://apify.com/everlasting_card/domain-techstack-rdap-mcp/examples/shopify-stripe-hubspot-techstack-classifier) · [RDAP Expiry & DMARC Auditor](https://apify.com/everlasting_card/domain-techstack-rdap-mcp/examples/domain-rdap-expiry-dmarc-security-auditor) · [Cloud, CDN & AI-Bot Fingerprinter](https://apify.com/everlasting_card/domain-techstack-rdap-mcp/examples/b2b-prospect-cloud-cdn-fingerprinter)
+- **`pdf-to-markdown-tables-mcp`:** [PDF to RAG Markdown & Tables](https://apify.com/everlasting_card/pdf-to-markdown-tables-mcp/examples/convert-public-pdf-to-rag-markdown-tables) · [Financial Report Table Extractor](https://apify.com/everlasting_card/pdf-to-markdown-tables-mcp/examples/financial-report-pdf-table-markdown-extractor) · [Multi-Column Academic RAG Chunker](https://apify.com/everlasting_card/pdf-to-markdown-tables-mcp/examples/rag-multi-column-academic-pdf-chunker) · [Invoice & Filing Table Parser](https://apify.com/everlasting_card/pdf-to-markdown-tables-mcp/examples/invoice-sec-filing-structured-table-parser)
+
+---
+
 ## Included Runnable Recipes
 
 | Recipe | Target Actor(s) | Path |
